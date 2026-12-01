@@ -1,15 +1,15 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "today": "2026-11-30",
-  "generated_at": "2026-11-30T05:36:39.397305",
+  "today": "2026-12-01",
+  "generated_at": "2026-12-01T13:30:50.468454",
   "days": [
     {
       "date": "2026-11-30",
       "weekday": "LUN",
       "day_number": 30,
       "date_label": "Lunedi 30 Novembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "NEW TRAINING BLOCK W1/4",
@@ -232,7 +232,7 @@
       "weekday": "MAR",
       "day_number": 1,
       "date_label": "Martedi 1 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "S1: WARM UP",
@@ -451,14 +451,14 @@
               "src": "https://youtu.be/xMlg4l9KzTw"
             },
             {
-              "title": "Lat pulsed stretching with reach through",
-              "kind": "youtube",
-              "src": "https://youtu.be/P7scr-51piE"
-            },
-            {
               "title": "Rowing",
               "kind": "youtube",
               "src": "https://youtu.be/laeQp7wm1Sg"
+            },
+            {
+              "title": "Lat pulsed stretching with reach through",
+              "kind": "youtube",
+              "src": "https://youtu.be/P7scr-51piE"
             }
           ]
         },
@@ -652,14 +652,14 @@
               "src": "https://youtu.be/ehAwk6wVhU0"
             },
             {
-              "title": "Echo bike",
-              "kind": "youtube",
-              "src": "https://youtu.be/mWQCkhNZwo4"
-            },
-            {
               "title": "Ski erg",
               "kind": "youtube",
               "src": "https://youtu.be/BrjPTwj7iiU"
+            },
+            {
+              "title": "Echo bike",
+              "kind": "youtube",
+              "src": "https://youtu.be/mWQCkhNZwo4"
             }
           ]
         }
@@ -739,6 +739,11 @@
               "src": "https://youtu.be/epz0DDW91KE"
             },
             {
+              "title": "Dynamic bent arm pec opener",
+              "kind": "youtube",
+              "src": "https://youtu.be/Fv0KnjRiLf8"
+            },
+            {
               "title": "Snatch pull",
               "kind": "youtube",
               "src": "https://youtu.be/kCR_MF928QU"
@@ -772,11 +777,6 @@
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
-            },
-            {
-              "title": "Dynamic bent arm pec opener",
-              "kind": "youtube",
-              "src": "https://youtu.be/Fv0KnjRiLf8"
             }
           ]
         },
@@ -875,14 +875,14 @@
           "description": "Conditioning, Machine capacity (Echo Bike, Ski specific)\n\na. 2-1-:30 minutes of:\nEcho bike\nSki \n(Increase pace as time drops)\n\nb. 4 sets,\n4 minute Echo Bike at Threshold\n-2 minute Rest-\n4 minute Ski at Threshold\n-2 minute Rest-\nPace: Highest sustainable output  │  \"Threshold\" │ RPE 8 │ Heavy-Severe intensity domain │ Z4 │ Around 85% of 10 minute Max Cal Echo bike / 5k Ski pace\n\nProgression: (Volume progression)\nW1: (Current)\n4 sets,\n4 minute Echo Bike at Threshold\n-2 minute Rest-\n4 minute Ski at Threshold\n-2 minute Rest-\nW2: 4 sets,\n4:30 minute Echo Bike at Threshold\n-2 minute Rest-\n4:30 minute Ski at Threshold\n-2 minute Rest-\nW3: 4 sets,\n5 minute Echo Bike at Threshold\n-2 minute Rest-\n5 minute Ski at Threshold\n-2 minute Rest-\nW4: No session 2 (Transition week)",
           "attachments": [
             {
-              "title": "Echo bike",
-              "kind": "youtube",
-              "src": "https://youtu.be/mWQCkhNZwo4"
-            },
-            {
               "title": "Ski erg",
               "kind": "youtube",
               "src": "https://youtu.be/BrjPTwj7iiU"
+            },
+            {
+              "title": "Echo bike",
+              "kind": "youtube",
+              "src": "https://youtu.be/mWQCkhNZwo4"
             }
           ]
         }
@@ -911,6 +911,11 @@
               "src": "https://youtu.be/SJipL2J8qXI"
             },
             {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
+            },
+            {
               "title": "2 Way Fly (Pec + Delt / Side + Front)",
               "kind": "youtube",
               "src": "https://youtu.be/jKhAZyIOhDI"
@@ -919,11 +924,6 @@
               "title": "Pec pulsed stretches",
               "kind": "youtube",
               "src": "https://youtu.be/-QMLSNpXpPM"
-            },
-            {
-              "title": "Ski",
-              "kind": "youtube",
-              "src": "https://youtu.be/wunfbZl354o"
             }
           ]
         },
@@ -1005,6 +1005,11 @@
               "src": "https://youtu.be/tdDrAvtAk1Y"
             },
             {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
+            },
+            {
               "title": "Butterfly C2B (slow mo)",
               "kind": "youtube",
               "src": "https://youtu.be/nbO0mlj0XZA"
@@ -1013,11 +1018,6 @@
               "title": "Kipping Chest to bar (Classic kip)",
               "kind": "youtube",
               "src": "https://youtu.be/MIcu1-4mGDU"
-            },
-            {
-              "title": "Ski",
-              "kind": "youtube",
-              "src": "https://youtu.be/wunfbZl354o"
             }
           ]
         },
