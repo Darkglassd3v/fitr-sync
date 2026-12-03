@@ -1,8 +1,8 @@
 {
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "today": "2026-12-02",
-  "generated_at": "2026-12-02T19:36:07.800148",
+  "today": "2026-12-03",
+  "generated_at": "2026-12-03T23:10:41.499038",
   "days": [
     {
       "date": "2026-11-30",
@@ -404,7 +404,7 @@
       "weekday": "MER",
       "day_number": 2,
       "date_label": "Mercoledi 2 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "S1: WARM UP",
@@ -671,7 +671,7 @@
       "weekday": "GIO",
       "day_number": 3,
       "date_label": "Giovedi 3 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "OPTION 1: FULL REST / BODYWORK",
@@ -764,11 +764,6 @@
               "src": "https://youtu.be/2SsF1kJu0Xg"
             },
             {
-              "title": "Squat Mobility flow",
-              "kind": "youtube",
-              "src": "https://youtu.be/sdsIUctt2ZI"
-            },
-            {
               "title": "ATWYEI banded shoulder warm up",
               "kind": "youtube",
               "src": "https://youtu.be/LUe8FsepRsc"
@@ -777,6 +772,11 @@
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
+            },
+            {
+              "title": "Squat Mobility flow",
+              "kind": "youtube",
+              "src": "https://youtu.be/sdsIUctt2ZI"
             }
           ]
         },
@@ -1000,16 +1000,6 @@
               "src": "https://youtu.be/plWVwbzvqlA"
             },
             {
-              "title": "Burpees lateral over bench",
-              "kind": "youtube",
-              "src": "https://youtu.be/tdDrAvtAk1Y"
-            },
-            {
-              "title": "Ski",
-              "kind": "youtube",
-              "src": "https://youtu.be/wunfbZl354o"
-            },
-            {
               "title": "Butterfly C2B (slow mo)",
               "kind": "youtube",
               "src": "https://youtu.be/nbO0mlj0XZA"
@@ -1018,6 +1008,16 @@
               "title": "Kipping Chest to bar (Classic kip)",
               "kind": "youtube",
               "src": "https://youtu.be/MIcu1-4mGDU"
+            },
+            {
+              "title": "Burpees lateral over bench",
+              "kind": "youtube",
+              "src": "https://youtu.be/tdDrAvtAk1Y"
+            },
+            {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
             }
           ]
         },
