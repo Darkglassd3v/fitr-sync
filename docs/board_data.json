@@ -1,15 +1,15 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "today": "2026-12-07",
-  "generated_at": "2026-12-07T05:37:57.981730",
+  "today": "2026-12-08",
+  "generated_at": "2026-12-08T09:20:54.227731",
   "days": [
     {
       "date": "2026-12-07",
       "weekday": "LUN",
       "day_number": 7,
       "date_label": "Lunedi 7 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "CURRENT TRAINING BLOCK W2/4",
@@ -222,7 +222,7 @@
       "weekday": "MAR",
       "day_number": 8,
       "date_label": "Martedi 8 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "S1: WARM UP",
@@ -577,14 +577,14 @@
           "description": "Conditioning, Mixed modalities - “Lifting the roof” (V02 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\na. Warm up \n2 minute Echo bike (Easy) \n2 minute Ski (Easy) \n5 Shuttle runs (easy)\n1 minute Echo bike (Moderate) \n1 minute Ski (Moderate) \n4 Shuttle runs (Moderate)\n:30 minute Echo bike (Hard) \n:30 minute Ski (Hard) \n3 Shuttle runs (Hard)\n\nb. Main\n40 min EMOM\nMin 1: 30 sec Max Cal Echo Bike\nMin 2: 45 sec Max Cal Ski\nMin 3: Max distance Shuttle runs (1 rep is 25ft/7.6m out + 25ft/7.6m back)\nMin 4: Rest\n\nProgression: (variety progression)\nW1, W2, W3: Various formats across the 3 weeks. \nW4: Transition week. (No session 2)",
           "attachments": [
             {
-              "title": "Echo bike",
-              "kind": "youtube",
-              "src": "https://youtu.be/6QUewmGEhDs"
-            },
-            {
               "title": "Shuttle run",
               "kind": "youtube",
               "src": "https://youtu.be/3woWx1Xd57g"
+            },
+            {
+              "title": "Echo bike",
+              "kind": "youtube",
+              "src": "https://youtu.be/6QUewmGEhDs"
             },
             {
               "title": "Ski",
@@ -669,6 +669,11 @@
               "src": "https://youtu.be/epz0DDW91KE"
             },
             {
+              "title": "Dynamic bent arm pec opener",
+              "kind": "youtube",
+              "src": "https://youtu.be/Fv0KnjRiLf8"
+            },
+            {
               "title": "Snatch pull",
               "kind": "youtube",
               "src": "https://youtu.be/kCR_MF928QU"
@@ -702,11 +707,6 @@
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
-            },
-            {
-              "title": "Dynamic bent arm pec opener",
-              "kind": "youtube",
-              "src": "https://youtu.be/Fv0KnjRiLf8"
             }
           ]
         },
