@@ -1,8 +1,8 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "today": "2026-12-08",
-  "generated_at": "2026-12-08T09:20:54.227731",
+  "today": "2026-12-09",
+  "generated_at": "2026-12-09T08:59:03.112289",
   "days": [
     {
       "date": "2026-12-07",
@@ -222,7 +222,7 @@
       "weekday": "MAR",
       "day_number": 8,
       "date_label": "Martedi 8 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "S1: WARM UP",
@@ -394,7 +394,7 @@
       "weekday": "MER",
       "day_number": 9,
       "date_label": "Mercoledi 9 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "S1: WARM UP",
@@ -664,6 +664,11 @@
           "description": "Warm up \n\na.  (Optional) Metabolic prep and blood flow: \n4 min Echo bike (Easy-Moderate tempo)\n \nb.  (Optional) Squat Snatch mobility Flow: \n10 Deep Squat into Hamstring stretch\n10 Alt. Bottom of squat Thoracic rotations\n10 Bottom of Squat external rotations\n10 Alt. Bottom of Squat Internal rotations\n10 Bottom of squat back and forward flow\n60/60 Dynamic Lat stretch with reach through\n60/60 sec Dynamic Pec Stretch\n+\n (Optional) Shoulder Activation Flow: \nATWYEI Banded routine (10 of each)\n\nc. Barbell build up:\n1 round (Rest as needed between exercises)\n6 Snatch Pulls (Empty bar)\n6 Muscle Snatch (Empty bar)\n6 BNT Snatch Grip Thrusters (Empty Bar)\n6 Squat Snatch  (Empty Bar)\n4 Snatch Pulls (40/25kg │ 95/65lbs)\n4 Muscle Snatch (40/25kg │ 95/65lbs)\n4 BNT Snatch Grip Thrusters (40/25kg │ 95/65lbs)\n4 Squat Snatch (40/25kg │ 95/65lbs)\n2 Snatch Pulls (50-60/35-40kg │ 115-135/80-95lbs)\n2 Muscle Snatch (50-60/35-40kg │ 115-135/80-95lbs)\n2 BNT Snatch Grip Thrusters (50-60/35-40kg │ 115-135/80-95lbs)\n2 Squat Snatch (50-60/35-40kg │ 115-135/80-95lbs)",
           "attachments": [
             {
+              "title": "Rings lat stretch with reaches",
+              "kind": "youtube",
+              "src": "https://youtu.be/CjF7FyMas_g"
+            },
+            {
               "title": "Muscle Snatch +  Behind the neck Snatch Grip Thrusters",
               "kind": "youtube",
               "src": "https://youtu.be/epz0DDW91KE"
@@ -694,19 +699,14 @@
               "src": "https://youtu.be/LUe8FsepRsc"
             },
             {
-              "title": "Squat Mobility flow",
-              "kind": "youtube",
-              "src": "https://youtu.be/sdsIUctt2ZI"
-            },
-            {
-              "title": "Rings lat stretch with reaches",
-              "kind": "youtube",
-              "src": "https://youtu.be/CjF7FyMas_g"
-            },
-            {
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
+            },
+            {
+              "title": "Squat Mobility flow",
+              "kind": "youtube",
+              "src": "https://youtu.be/sdsIUctt2ZI"
             }
           ]
         },
@@ -763,6 +763,11 @@
           "description": "Conditioning, “Lifting the roof” (V02 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\nElite:\na. 6 sets, 3 min AMRAP / 3 min Rest, alternating between #1 and #2:\n#1: 21/17 Calories Row \n 15 Barbell Hang Power Cleans (52/35kg ⎸ 115/75lbs)\n+ max Calories Row in the remaining time\n\n#2: 21/17 Calories Row\n 15 Front squat (52/35kg ⎸ 115/75lbs)\n+ max Calories Row in the remaining time\n\nRX \na. 6 sets, 3 min AMRAP / 3 min Rest, alternating between #1 and #2:\n#1: 21/17 Calories Row \n 15 Barbell Hang Power Cleans (43/30kg ⎸ 95/65lbs)\n+ max Calories Row in the remaining time\n\n#2: 21/17 Calories Row\n 15 Front squat (43/30kg ⎸ 95/65lbs)\n+ max Calories Row in the remaining time\n\nIntermediate\na. 6 sets, 3 min AMRAP / 3 min Rest, alternating between #1 and #2:\n#1: 18/14 Calories Row \n 12 Barbell Hang Power Cleans (43/30kg ⎸ 95/65lbs)\n+ max Calories Row in the remaining time\n\n#2: 18/14 Calories Row\n 12 Front squat (43/30kg ⎸ 95/65lbs)\n+ max Calories Row in the remaining time\n\nScore: Calories cumulated across the 6 sets (Make sure to put a comment with what level you completed the workout at)\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": [
             {
+              "title": "Barbell front squat",
+              "kind": "youtube",
+              "src": "https://youtu.be/RtVhWBBqDyE"
+            },
+            {
               "title": "Hang Power Cleans",
               "kind": "youtube",
               "src": "https://youtu.be/mOh0yZFMo1s"
@@ -771,11 +776,6 @@
               "title": "Rowing",
               "kind": "youtube",
               "src": "https://youtu.be/qE47GDXPQDY"
-            },
-            {
-              "title": "Barbell front squat",
-              "kind": "youtube",
-              "src": "https://youtu.be/RtVhWBBqDyE"
             }
           ]
         },
