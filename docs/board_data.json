@@ -1,8 +1,8 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "today": "2026-12-11",
-  "generated_at": "2026-12-11T13:09:38.280132",
+  "today": "2026-12-12",
+  "generated_at": "2026-12-12T13:18:14.400263",
   "days": [
     {
       "date": "2026-12-07",
@@ -657,7 +657,7 @@
       "weekday": "VEN",
       "day_number": 11,
       "date_label": "Venerdi 11 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "S1: WARM UP",
@@ -829,7 +829,7 @@
       "weekday": "SAB",
       "day_number": 12,
       "date_label": "Sabato 12 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "S1: WARM UP",
