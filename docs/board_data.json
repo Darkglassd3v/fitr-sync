@@ -1,8 +1,8 @@
 {
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "today": "2026-12-16",
-  "generated_at": "2026-12-16T10:53:22.956913",
+  "today": "2026-12-17",
+  "generated_at": "2026-12-17T04:12:30.266638",
   "days": [
     {
       "date": "2026-12-14",
@@ -389,7 +389,7 @@
       "weekday": "MER",
       "day_number": 16,
       "date_label": "Mercoledi 16 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "S1: WARM UP",
@@ -616,7 +616,7 @@
       "weekday": "GIO",
       "day_number": 17,
       "date_label": "Giovedi 17 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "OPTION 1: FULL REST / BODYWORK",
@@ -714,14 +714,14 @@
               "src": "https://youtu.be/LUe8FsepRsc"
             },
             {
-              "title": "Squat Mobility flow",
-              "kind": "youtube",
-              "src": "https://youtu.be/sdsIUctt2ZI"
-            },
-            {
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
+            },
+            {
+              "title": "Squat Mobility flow",
+              "kind": "youtube",
+              "src": "https://youtu.be/sdsIUctt2ZI"
             }
           ]
         },
