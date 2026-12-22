@@ -1,15 +1,15 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "today": "2026-12-21",
-  "generated_at": "2026-12-21T03:41:09.232536",
+  "today": "2026-12-22",
+  "generated_at": "2026-12-22T05:08:53.182493",
   "days": [
     {
       "date": "2026-12-21",
       "weekday": "LUN",
       "day_number": 21,
       "date_label": "Lunedi 21 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "TRANSITION WEEK",
@@ -221,7 +221,7 @@
       "weekday": "MAR",
       "day_number": 22,
       "date_label": "Martedi 22 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "TRANSITION WEEK",
@@ -368,6 +368,11 @@
           "description": "Warm up \n\na.  (Optional) Metabolic prep and blood flow: \n4 min Row performed as 8 sets of: 20 sec Easy / 10 sec Hard\n\nb.  (Optional) Mobility Flow+Banded Activation:\n60/60 sec Lat stretch with reaches\n30 sec Supinated Hang from pull up bar (fully relaxed)\n+\nGeneral banded upper-body warm up:\n20 Banded Pull aparts\n20 Banded Delt raises\n20 Banded Bicep curls\n20 Banded Face Pulls\n20 Banded Tricep extensions\n\nc. Build up: \n15 Supinated ring rows\n15 Empty barbell Bent over rows\n-Into-\nBegin building up to your working sets for the Chin ups and Banded bent over barbell rows",
           "attachments": [
             {
+              "title": "Banded pull apart",
+              "kind": "youtube",
+              "src": "https://youtu.be/polViRSRkyw"
+            },
+            {
               "title": "Banded Tricep extensions",
               "kind": "youtube",
               "src": "https://youtu.be/jRC4vC0HVl8"
@@ -411,11 +416,6 @@
               "title": "Lat pulsed stretching with reach through",
               "kind": "youtube",
               "src": "https://youtu.be/P7scr-51piE"
-            },
-            {
-              "title": "Banded pull apart",
-              "kind": "youtube",
-              "src": "https://youtu.be/polViRSRkyw"
             }
           ]
         },
@@ -615,6 +615,11 @@
               "src": "https://youtu.be/epz0DDW91KE"
             },
             {
+              "title": "Dynamic bent arm pec opener",
+              "kind": "youtube",
+              "src": "https://youtu.be/Fv0KnjRiLf8"
+            },
+            {
               "title": "Snatch pull",
               "kind": "youtube",
               "src": "https://youtu.be/kCR_MF928QU"
@@ -648,11 +653,6 @@
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
-            },
-            {
-              "title": "Dynamic bent arm pec opener",
-              "kind": "youtube",
-              "src": "https://youtu.be/Fv0KnjRiLf8"
             }
           ]
         },
