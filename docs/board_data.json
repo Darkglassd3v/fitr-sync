@@ -1,8 +1,8 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "today": "2026-12-22",
-  "generated_at": "2026-12-22T05:08:53.182493",
+  "today": "2026-12-23",
+  "generated_at": "2026-12-23T04:25:00.897089",
   "days": [
     {
       "date": "2026-12-21",
@@ -221,7 +221,7 @@
       "weekday": "MAR",
       "day_number": 22,
       "date_label": "Martedi 22 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "TRANSITION WEEK",
@@ -356,7 +356,7 @@
       "weekday": "MER",
       "day_number": 23,
       "date_label": "Mercoledi 23 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "TRANSITION WEEK",
@@ -610,6 +610,11 @@
           "description": "Warm up \n\na.  (Optional) Metabolic prep and blood flow: \n4 min Echo bike (Easy-Moderate tempo)\n \nb.  (Optional) Squat Snatch mobility Flow: \n10 Deep Squat into Hamstring stretch\n10 Alt. Bottom of squat Thoracic rotations\n10 Bottom of Squat external rotations\n10 Alt. Bottom of Squat Internal rotations\n10 Bottom of squat back and forward flow\n60/60 Dynamic Lat stretch with reach through\n60/60 sec Dynamic Pec Stretch\n+\n (Optional) Shoulder Activation Flow: \nATWYEI Banded routine (10 of each)\n\nc. Barbell build up:\n1 round (Rest as needed between exercises)\n6 Snatch Pulls (Empty bar)\n6 Muscle Snatch (Empty bar)\n6 BNT Snatch Grip Thrusters (Empty Bar)\n6 Squat Snatch  (Empty Bar)\n4 Snatch Pulls (40/25kg │ 95/65lbs)\n4 Muscle Snatch (40/25kg │ 95/65lbs)\n4 BNT Snatch Grip Thrusters (40/25kg │ 95/65lbs)\n4 Squat Snatch (40/25kg │ 95/65lbs)\n2 Snatch Pulls (50-60/35-40kg │ 115-135/80-95lbs)\n2 Muscle Snatch (50-60/35-40kg │ 115-135/80-95lbs)\n2 BNT Snatch Grip Thrusters (50-60/35-40kg │ 115-135/80-95lbs)\n2 Squat Snatch (50-60/35-40kg │ 115-135/80-95lbs)",
           "attachments": [
             {
+              "title": "Rings lat stretch with reaches",
+              "kind": "youtube",
+              "src": "https://youtu.be/CjF7FyMas_g"
+            },
+            {
               "title": "Muscle Snatch +  Behind the neck Snatch Grip Thrusters",
               "kind": "youtube",
               "src": "https://youtu.be/epz0DDW91KE"
@@ -640,19 +645,14 @@
               "src": "https://youtu.be/LUe8FsepRsc"
             },
             {
-              "title": "Squat Mobility flow",
-              "kind": "youtube",
-              "src": "https://youtu.be/sdsIUctt2ZI"
-            },
-            {
-              "title": "Rings lat stretch with reaches",
-              "kind": "youtube",
-              "src": "https://youtu.be/CjF7FyMas_g"
-            },
-            {
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
+            },
+            {
+              "title": "Squat Mobility flow",
+              "kind": "youtube",
+              "src": "https://youtu.be/sdsIUctt2ZI"
             }
           ]
         },
@@ -766,6 +766,11 @@
               "src": "https://youtu.be/SJipL2J8qXI"
             },
             {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
+            },
+            {
               "title": "2 Way Fly (Pec + Delt / Side + Front)",
               "kind": "youtube",
               "src": "https://youtu.be/jKhAZyIOhDI"
@@ -774,11 +779,6 @@
               "title": "Pec pulsed stretches",
               "kind": "youtube",
               "src": "https://youtu.be/-QMLSNpXpPM"
-            },
-            {
-              "title": "Ski",
-              "kind": "youtube",
-              "src": "https://youtu.be/wunfbZl354o"
             }
           ]
         },
