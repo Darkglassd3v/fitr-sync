@@ -1,8 +1,8 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "today": "2026-12-23",
-  "generated_at": "2026-12-23T04:25:00.897089",
+  "today": "2026-12-24",
+  "generated_at": "2026-12-24T04:30:47.401577",
   "days": [
     {
       "date": "2026-12-21",
@@ -356,7 +356,7 @@
       "weekday": "MER",
       "day_number": 23,
       "date_label": "Mercoledi 23 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "TRANSITION WEEK",
@@ -537,7 +537,7 @@
       "weekday": "GIO",
       "day_number": 24,
       "date_label": "Giovedi 24 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "TRANSITION WEEK",
@@ -829,11 +829,6 @@
           "description": "Conditioning, “Raising the ceiling” (Threshold intervals │ 75-85% effort │ Heavy-Severe intensity domain)\n\nElite:\na. For time:\n63 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n21 Bar Muscle-ups\n\n- 2 min rest-\n\n3 rounds of:\n21 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n7 Bar Muscle-ups\n\nRX:\na. For time:\n63 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n15 Bar Muscle-ups\n\n- 2 min rest-\n\n3 rounds of:\n21 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n5 Bar Muscle-ups\n\nIntermediate:\na. For time\n2 rounds of:\n30 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n5 Bar Muscle-ups\n\n- 2 min rest-\n\n4 rounds of:\n15 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n3 Bar Muscle-ups\n\nScaled\na.For time:\n63 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n21 Pull-ups\n\n- 2 min rest-\n\n3 rounds of:\n21 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n7 Pull-ups\n\nStruggle with Ring/Bar Muscle-ups or Chest to bar?  Follow the progressions found in the attached PDF.\n\nScore: Total time, rest included. (Make sure to put a comment with what level you completed the workout at)\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": [
             {
-              "title": "Wall balls",
-              "kind": "youtube",
-              "src": "https://youtu.be/ucONNi7Us2E"
-            },
-            {
               "title": "Ring Muscle ups",
               "kind": "youtube",
               "src": "https://youtu.be/17WLm-M4_hk"
@@ -847,6 +842,11 @@
               "title": "Bar Muscle ups",
               "kind": "youtube",
               "src": "https://youtu.be/XUNIaERb7Vw"
+            },
+            {
+              "title": "Wall balls",
+              "kind": "youtube",
+              "src": "https://youtu.be/ucONNi7Us2E"
             }
           ]
         },
