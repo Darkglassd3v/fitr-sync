@@ -1,8 +1,8 @@
 {
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "today": "2026-12-26",
-  "generated_at": "2026-12-26T04:09:51.455808",
+  "today": "2026-12-27",
+  "generated_at": "2026-12-27T03:50:37.962905",
   "days": [
     {
       "date": "2026-12-21",
@@ -744,7 +744,7 @@
       "weekday": "SAB",
       "day_number": 26,
       "date_label": "Sabato 26 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "TRANSITION WEEK",
@@ -879,7 +879,7 @@
       "weekday": "DOM",
       "day_number": 27,
       "date_label": "Domenica 27 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "FULL REST DAY",
