@@ -1,24 +1,19 @@
 {
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-27",
-  "today": "2026-12-27",
-  "generated_at": "2026-12-27T03:50:37.962905",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "today": "2026-12-28",
+  "generated_at": "2026-12-28T04:13:36.339169",
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "weekday": "LUN",
-      "day_number": 21,
-      "date_label": "Lunedi 21 Dicembre",
-      "is_today": false,
+      "day_number": 28,
+      "date_label": "Lunedi 28 Dicembre",
+      "is_today": true,
       "sections": [
         {
-          "title": "TRANSITION WEEK",
-          "description": "Hi Team,\n\nWe’re wrapping up our current training block this week.\n\nWeek 4/4 will be what I call a transition week.\n\nWhat does that mean? After three weeks of rigid, structured progressions, we're going to change things up slightly. We do so in order to balance the rigidity and flexibility that make up a great training program for CrossFit. \nToo much structure and set systems has its limitations, just as too much variance and chaos does.\nFor us, based on the last 11 years of programming/training/coaching, we've found a 3-week \"on\" / 1-week \"off\" routine to be the most effective way to balance out the above.\n\nThere will be less training overall this week to allow for better quality and better recovery, so that you are ready for a new training week starting next Monday. (One session a day)\n \nIntensity is self-regulated. If you feel great, push. If you don’t, dial it back.\n_______________________\nMonday 28th of December we start fresh and continue our progressive overload with the Heavy/Light design. I can’t wait to show you what’s coming.\n– André Houdet\nnst",
-          "attachments": []
-        },
-        {
-          "title": "CURRENT TRAINING BLOCK W4/4",
-          "description": "Welcome to week 4 of our new training block Team,\nIf you just joined the team, make sure to read below:\n\nI encourage you to watch the block explanation video below that will give you a deep insight into how the program is structured from a macro to micro level (Global-->Weekly-->Daily overview). \nVideo link (block explanation):  https://youtu.be/3vQCkFH3ACk\n\nIf you do not have the time to watch the block explanation video, you can as always read the detailed notes attached in each section of the program to understand the intent behind everything. \n\nOur goal with this training program is to have you feel:\na. Constant progress through consistent good training weeks.\nb. Feeling good (injury free)\nc. Motivated and driven as you see and understand the intention of how the program is structured.\n\nOur training principles to have success with the program:\n#1 If you want to be good at something, you must above all else,\nbe consistent.\n#2 Minimum Effective dose: This is a principle that we use to underline the concept of more frequent good training sessions leads to better results long term. Often if we train too hard we also need a longer recovery time before we can train hard again. Rather keep 5% in the tank instead of overreaching. Typically, people who do not take the needed recovery time from the sessions where they did more than they should end up injured/hits a plateau. We do not need to go to the maximum every time to create adaptation. \n#3 Self-regulation: Listen to your body and adjust the intensity based on how you feel.\n#4 Consistently good rather than occasionally great: Many good sessions are always better than a few great. \n#5 The devil is in the detail: Be deliberate and pay attention to set up/reps/tempo/intensity described in the program. \n#6 Stay in your lane: Don’t get caught up in anybody else’s game, you focus on you and your progress.\n#7 Technique > Load\n#8 Quality > Quantity\n#9 Principles > Methods\n--------------------------------------\nHave a great training block team,\n/𝙰𝚗𝚍𝚛𝚎 𝙷𝚘𝚞𝚍𝚎𝚝\n𝙳𝚒𝚛𝚎𝚌𝚝𝚘𝚛 𝚘𝚏 𝚃𝚛𝚊𝚒𝚗𝚒𝚗𝚐.\n𝚗𝚜𝚝.",
+          "title": "NEW TRAINING BLOCK W1/4",
+          "description": "Welcome to week 1 of our new training block Team,\nIf you just joined the team, make sure to read below:\n\nI encourage you to watch the block explanation video below that will give you a deep insight into how the program is structured from a macro to micro level (Global-->Weekly-->Daily overview). \nVideo link (block explanation): https://youtu.be/OcWozHt6Epg?si=iBxHxqPopRSsdiyn\n\nIf you do not have the time to watch the block explanation video, you can as always read the detailed notes attached in each section of the program to understand the intent behind everything. Due to FITr's layout, we have added the text as attachments to have less text in each box.\n\nOur goal with this training program is to have you feel:\na. Constant progress through consistent good training weeks.\nb. Feeling good (injury free)\nc. Motivated and driven as you see and understand the intention of how the program is structured.\n\nOur training principles to have success with the program:\n#1 If you want to be good at something, you must above all else,\nbe consistent.\n#2 Minimum Effective dose: This is a principle that we use to underline the concept of more frequent good training sessions leads to better results long term. Often if we train too hard we also need a longer recovery time before we can train hard again. Rather keep 5% in the tank instead of overreaching. Typically, people who do not take the needed recovery time from the sessions where they did more than they should end up injured/hits a plateau. We do not need to go to the maximum every time to create adaptation. \n#3 Self-regulation: Listen to your body and adjust the intensity based on how you feel.\n#4 Consistently good rather than occasionally great: Many good sessions are always better than a few great. \n#5 The devil is in the detail: Be deliberate and pay attention to set up/reps/tempo/intensity described in the program. \n#6 Stay in your lane: Don’t get caught up in anybody else’s game, you focus on you and your progress.\n#7 Technique > Load\n#8 Quality > Quantity\n#9 Principles > Methods\n--------------------------------------\nHave a great training block team,\n/𝙰𝚗𝚍𝚛𝚎 𝙷𝚘𝚞𝚍𝚎𝚝\n𝙳𝚒𝚛𝚎𝚌𝚝𝚘𝚛 𝚘𝚏 𝚃𝚛𝚊𝚒𝚗𝚒𝚗𝚐.\n𝚗𝚜𝚝.",
           "attachments": []
         },
         {
@@ -26,35 +21,412 @@
           "description": "(On YouTube, you can switch the audio track to almost any language and enable subtitles in your native language as well.)",
           "attachments": [
             {
-              "title": "Podium Chaser, Compete, Power Hour Block Explanation video 30.11-27.12",
+              "title": "Block explanation video for Compete, Podium Chaser, Power Hour (28.12-24.01)",
               "kind": "youtube",
-              "src": "https://youtu.be/3vQCkFH3ACk"
+              "src": "https://youtu.be/OcWozHt6Epg"
             }
           ]
         },
         {
           "title": "UNDERSTANDING THE DESIGNS",
-          "description": "NST Block & Mesocycle Designs\n\n3 months ago we introduced a new program structure that we call the Upper/Lower design.\n\nWe didn't change what we train. We changed how we organize it.\n\nAs I've explained across the last few training block videos, each design has its own strengths and weaknesses. To get the best of both worlds, we are alternating between the Upper/Lower- and the Heavy/Light design.\n\nBy alternating between the two, we expose you to different ways of distributing training stress while continuing to train the same physical qualities.\n\nThis gives us access to the strengths of both systems, allows us to manage training stress in different ways, and helps us continue developing the most well-rounded fitness.\n\nFor this training block, after the last 4 weeks of the Heavy/Light design we're going to use the Upper/Lower design (biased toward upper stimulus).\n\nBelow, I've elaborated on the what, why, and how behind both designs so that you can understand the reasoning behind each one and how they affect your training.\n\n1. Our Heavy/Light Design\nOur Heavy/Light design organizes the week primarily around the type of stress we're applying.\n\nWe alternate between:\nHeavy days:\n-Absolute Strength\n-Absolute Speed\n-Weightlifting / Strength-speed / Power\n-Strength-endurance / Hypertrophy\n-Strength Accessory\n\nand\n\nLight days:\n-Gymnastics (Press, Pull, Compress)\n-Conditioning (Low-intensity work / Threshold work / VO₂ max)\n\nThe idea isn't that \"Heavy\" means hard and \"Light\" means easy.\nRather, we're changing how the body is being stressed.\nHeavy days generally have greater mechanical and neural demands, while our Light days generally involve less mechanical strain and allow us to place more emphasis on metabolic and gymnastics work.\nThis gives each day a very clear purpose.\nWhen you come into a Heavy day, you know we're there to develop strength and power.\nWhen you come into a Light day, you know we're there to develop your engine and gymnastics capacity.\nThat clarity is one of the major strengths of this system.\nIt also makes it very easy for us to introduce specific biases when we want to emphasize a particular quality. That's why we offer a STR/WL bias and GYM/COND. bias for Power Hour and Compete when using this design.\n\n2. Why add another design structure if this one works?\nBecause there isn't one perfect structure that works.\nEvery structure has strengths and limitations.\nWhen you use the same structure for a long period of time, you become very efficient at handling the way that particular structure distributes stress.\nThat's not necessarily a bad thing. In fact, adaptation is exactly what we're looking for.\nBut we can continue progressing by changing how we organize the training stimulus without having to completely change what we're training.\nThat's what we're doing here.\nWe're not throwing away our Heavy/Light (as you can see, we are back to it this block)\nWe've just added another tool (Upper/Lower design).\n\n3. Our Upper/Lower Design\nThe Upper/Lower design organizes the week differently.\nInstead of asking:\n\"What type of stress are we applying today?\"\nwe primarily ask:\n\"Where are we applying the stress today?\"\nWe alternate between:\nUpper-body biased days and Lower-body biased days.\nWe're still training the same physical qualities we did before. We're simply distributing the stress differently.\n\n4. What Are We Trying to Achieve With Upper/Lower when we use it?\nThe biggest difference is how we distribute muscular stress and training volume across the week.\nIn Heavy/Light, we often touch many movement patterns and muscle groups across consecutive days, even though the overall type of stress changes.\nWith Upper/Lower, we can concentrate more of the work for a particular region into its designated day and then give that region more time before exposing it to another major stimulus.\nThis gives us a different way of distributing volume and managing local muscular fatigue.\nIt also allows us to create more concentrated exposures to particular muscle groups and movement patterns.\nInstead of having every day contain a little bit of everything, we can create days with a clearer anatomical emphasis.\n\n5. The Trade-Off\nThere is always a trade-off.\nThe Heavy/Light design gives us a very clear separation between different types of stress.\nIt is excellent for protecting the quality of strength and weightlifting work and for creating clear training priorities.\nThe Upper/Lower design gives us a different advantage: it allows us to distribute muscular volume and local fatigue differently while giving us more flexibility in how we combine training qualities within a session.\nSo we're exchanging some of the strengths of Heavy/Light for some of the strengths of Upper/Lower.\nThat's intentional.\n\n6. Why Are We Alternating Them?\nGoing forward, we will be alternating between the two designs from block to block.\nEach block is 4 weeks.\nSo you will have:\nBlock 1: Heavy/Light\nBlock 2: Upper/Lower (3 Upper, 2 Lower)(Current block)\nBlock 3: Heavy/Light \nBlock 4: Upper/Lower (2 Upper, 3 Lower) \nAnd so on.\nThe goal isn't to constantly change things for the sake of change.\nThe goal is to use each system where it provides the most value.\nBy alternating between the two, we expose you to different ways of distributing training stress while continuing to train the same underlying physical qualities.\nThis gives us access to the strengths of both systems, allows us to manage fatigue in different ways, and gives us more flexibility in how we develop well-rounded fitness over time.\n\n7. The Big Picture\nSo, if you remember only one thing from this explanation, remember this:\nWe're not changing what we train. We're changing how we organize it.\nHeavy/Light organizes training primarily around the type of stress.\nUpper/Lower organizes training primarily around where that stress is applied.\nBoth systems have strengths.\nBoth systems have limitations.\nAnd rather than choosing one and sticking with it forever, we're going to use both.\nBecause our goal isn't simply to make you good at one training structure.\nOur goal is to build the most well-rounded, capable, and sustainable athlete possible.\n//André\nnst",
+          "description": "NST Block & Mesocycle Designs\n\n3 months ago we introduced a new program structure that we call the Upper/Lower design.\n\nWe didn't change what we train. We changed how we organize it.\n\nAs I've explained across the last few training block videos, each design has its own strengths and weaknesses. To get the best of both worlds, we are alternating between the Upper/Lower- and the Heavy/Light design.\n\nBy alternating between the two, we expose you to different ways of distributing training stress while continuing to train the same physical qualities.\n\nThis gives us access to the strengths of both systems, allows us to manage training stress in different ways, and helps us continue developing the most well-rounded fitness.\n\nFor this training block, after the last 4 weeks of the Upper/Lower design we're going to use the Heavy/Light design.\n\nBelow, I've elaborated on the what, why, and how behind both designs so that you can understand the reasoning behind each one and how they affect your training.\n\n1. Our Heavy/Light Design\nOur Heavy/Light design organizes the week primarily around the type of stress we're applying.\n\nWe alternate between:\nHeavy days:\n-Absolute Strength\n-Absolute Speed\n-Weightlifting / Strength-speed / Power\n-Strength-endurance / Hypertrophy\n-Strength Accessory\n\nand\n\nLight days:\n-Gymnastics (Press, Pull, Compress)\n-Conditioning (Low-intensity work / Threshold work / VO₂ max)\n\nThe idea isn't that \"Heavy\" means hard and \"Light\" means easy.\nRather, we're changing how the body is being stressed.\nHeavy days generally have greater mechanical and neural demands, while our Light days generally involve less mechanical strain and allow us to place more emphasis on metabolic and gymnastics work.\nThis gives each day a very clear purpose.\nWhen you come into a Heavy day, you know we're there to develop strength and power.\nWhen you come into a Light day, you know we're there to develop your engine and gymnastics capacity.\nThat clarity is one of the major strengths of this system.\nIt also makes it very easy for us to introduce specific biases when we want to emphasize a particular quality. That's why we offer a STR/WL bias and GYM/COND. bias for Power Hour and Compete when using this design.\n\n2. Why add another design structure if this one works?\nBecause there isn't one perfect structure that works.\nEvery structure has strengths and limitations.\nWhen you use the same structure for a long period of time, you become very efficient at handling the way that particular structure distributes stress.\nThat's not necessarily a bad thing. In fact, adaptation is exactly what we're looking for.\nBut we can continue progressing by changing how we organize the training stimulus without having to completely change what we're training.\nThat's what we're doing here.\nWe're not throwing away our Heavy/Light (as you can see, we are back to it this block)\nWe've just added another tool (Upper/Lower design).\n\n3. Our Upper/Lower Design\nThe Upper/Lower design organizes the week differently.\nInstead of asking:\n\"What type of stress are we applying today?\"\nwe primarily ask:\n\"Where are we applying the stress today?\"\nWe alternate between:\nUpper-body biased days and Lower-body biased days.\nWe're still training the same physical qualities we did before. We're simply distributing the stress differently.\n\n4. What Are We Trying to Achieve With Upper/Lower when we use it?\nThe biggest difference is how we distribute muscular stress and training volume across the week.\nIn Heavy/Light, we often touch many movement patterns and muscle groups across consecutive days, even though the overall type of stress changes.\nWith Upper/Lower, we can concentrate more of the work for a particular region into its designated day and then give that region more time before exposing it to another major stimulus.\nThis gives us a different way of distributing volume and managing local muscular fatigue.\nIt also allows us to create more concentrated exposures to particular muscle groups and movement patterns.\nInstead of having every day contain a little bit of everything, we can create days with a clearer anatomical emphasis.\n\n5. The Trade-Off\nThere is always a trade-off.\nThe Heavy/Light design gives us a very clear separation between different types of stress.\nIt is excellent for protecting the quality of strength and weightlifting work and for creating clear training priorities.\nThe Upper/Lower design gives us a different advantage: it allows us to distribute muscular volume and local fatigue differently while giving us more flexibility in how we combine training qualities within a session.\nSo we're exchanging some of the strengths of Heavy/Light for some of the strengths of Upper/Lower.\nThat's intentional.\n\n6. Why Are We Alternating Them?\nGoing forward, we will be alternating between the two designs from block to block.\nEach block is 4 weeks.\nSo you will have:\nBlock 1: Heavy/Light\nBlock 2: Upper/Lower (3 Upper, 2 Lower)\nBlock 3: Heavy/Light (Current block)\nBlock 4: Upper/Lower (2 Upper, 3 Lower) \nAnd so on.\nThe goal isn't to constantly change things for the sake of change.\nThe goal is to use each system where it provides the most value.\nBy alternating between the two, we expose you to different ways of distributing training stress while continuing to train the same underlying physical qualities.\nThis gives us access to the strengths of both systems, allows us to manage fatigue in different ways, and gives us more flexibility in how we develop well-rounded fitness over time.\n\n7. The Big Picture\nSo, if you remember only one thing from this explanation, remember this:\nWe're not changing what we train. We're changing how we organize it.\nHeavy/Light organizes training primarily around the type of stress.\nUpper/Lower organizes training primarily around where that stress is applied.\nBoth systems have strengths.\nBoth systems have limitations.\nAnd rather than choosing one and sticking with it forever, we're going to use both.\nBecause our goal isn't simply to make you good at one training structure.\nOur goal is to build the most well-rounded, capable, and sustainable athlete possible.\n//André\nnst",
           "attachments": []
         },
         {
-          "title": "WARM UP",
-          "description": "Warm up \n\na. (Optional) Metabolic prep and blood flow: \n4 min Ski (Easy-Moderate tempo)\n \nb.  (Optional) Jerk mobility Flow: \n60/60 sec Dynamic Pec stretch \n60 Anterior Stretch (Set up your barbells in the rack for jerks and hang from it)\n+\n1-2 rounds of:\n15 Plate Pull overs (10/5kg │ 25/15lbs)\n30 sec Back Bridge\n\nc. Empty barbell positional work:\n10 Strict Press (Alt. between pressing from the front and from the back on each rep) (empty bar)\n10 Push Press (Alt. between pressing from the front and from the back on each rep) (empty bar)\n10 Push Jerks (Alt. between pressing from the front and from the back on each rep) (empty bar)\n10 Split Jerk (Alt. between pressing from the front and from the back on each rep) (empty bar)\n\nd. (Optional) Split jerk Foot work and stability\n4 sets, Rest as needed between\n4 Split Walks + 4 Split jumps + 4 Bodyweight split jerks\n-Into-\n4 Chaos Split press (Attach plates / Kb's / chains via light bands to barbell) (5-15kg per side)",
+          "title": "S1: WARM-UP - Snatch",
+          "description": "Warm up \n\na. (Optional) Mobility: \n60/60 sec Dynamic Pec stretch \n60/60 sec Dynamic Lat stretch \n60/60 sec Dynamic Anterior hip stretch \n60/60 sec Dynamic Posterior hip stretch\n\nb. (Optional) Specific prep: \n1-2 rounds:\n5/5 DB Windmills (15/10kg  │ 35/25lbs)\n30 sec Wall-sit Hold\n30 sec Double DB OH Hold (2x22.5/15kg  │ 2x50/35lbs)\n\nc. Snatch specific prep (empty barbell)\n3-positions Snatch pull (from mid-shin, below and above the knees)\n-rest as needed-\n3-positions Muscle snatch (from mid-shin, below and above the knees)\n-rest as needed-\n3-positions Power snatch (from mid-shin, below and above the knees)\n-rest as needed-\n3-positions Deep power snatch (from mid-shin, below and above the knees)\nNote: I really recommend getting comfortable with the deep power snatches, as every single time I've hit a new PB in Power Snatch, it has been because I've been working on getting used to a deeper catch position already from lighter weights. \n\nd. (Optional) Absolute-speed primer:\n10 x 1 Seated Box-Jump for quality\n\nNote: This piece is optional. Do it only if you have time. It serves as a primer for the strength-speed and absolute strength pieces that follow. By working on your rate of force development and speed, we prime the nervous system for the efforts to come. You can also easily add this into the empty barbell build up.",
           "attachments": [
             {
-              "title": "Plate pull over",
+              "title": "DB windmill",
               "kind": "youtube",
-              "src": "https://youtu.be/rImleg202Uo"
+              "src": "https://youtu.be/Z_2ujkryXbI"
             },
             {
-              "title": "Split jerk warm up routine",
+              "title": "Dynamic posterior hip box stretch",
               "kind": "youtube",
-              "src": "https://youtu.be/XQuimrI5LY0"
+              "src": "https://youtu.be/fcojabIIwNA"
             },
             {
-              "title": "Dynamic bent arm pec opener",
+              "title": "(Loaded) Wall sit",
               "kind": "youtube",
-              "src": "https://youtu.be/Fv0KnjRiLf8"
+              "src": "https://youtu.be/RUAWD26nLkI"
+            },
+            {
+              "title": "Double DB OH Iso hold",
+              "kind": "youtube",
+              "src": "https://youtu.be/cUIj6SgFlcQ"
+            },
+            {
+              "title": "Anterior hip stretch",
+              "kind": "youtube",
+              "src": "https://youtu.be/Ol9UhEDld4Y"
+            },
+            {
+              "title": "Seated Box Jump",
+              "kind": "youtube",
+              "src": "https://youtu.be/QdvP7Twjw2Q"
+            },
+            {
+              "title": "Pec pulsed stretches",
+              "kind": "youtube",
+              "src": "https://youtu.be/-QMLSNpXpPM"
+            },
+            {
+              "title": "Lat pulsed stretching with reach through",
+              "kind": "youtube",
+              "src": "https://youtu.be/P7scr-51piE"
+            },
+            {
+              "title": "3 Position Deep Power Snatch (Mid-shin, Below knees, Above knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/_7m5bWQ5kQI"
+            },
+            {
+              "title": "3 Position Power Snatch (Mid-shin, Below Knees, Above Knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/Ni8CpeosOTQ"
+            },
+            {
+              "title": "3 Position Snatch Pull (Mid-shin, Below knees, Above knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/ptUnScrSj98"
+            },
+            {
+              "title": "3 Position Muscle Snatch (Mid-shin, Below knees, Above Knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/rm8GGpR97Is"
+            }
+          ]
+        },
+        {
+          "title": "S1: STRENGTH-SPEED / WEIGHTLIFTING - Power Snatch",
+          "description": "Strength-Speed / \"Power\" / Weightlifting, Power Snatch (Hinge)\n\na. 9 sets, going every 90-120 sec:\nSets 1-2: 3 (1.1.1) Power Snatch\nSets 3-5: 2 (1.1) Power Snatch\nSets 6-9: 1 Power Snatch\n\n\"1.1.1\" means that the 3 reps are done as single and not touch & go. \n\nLoad: The following percentages are averages to aim for in week 1. Make sure each set is performed with good technique and positions before increasing the weight on the next set.\nSet 1: 3 reps at 55-60% of 1RM (@55%1RM_POWER_SNATCH - @60%1RM_POWER_SNATCH)\nSet 2: 3 reps at 60-65% of 1RM (@60%1RM_POWER_SNATCH - @65%1RM_POWER_SNATCH)\nSet 3: 2 reps at 65-70% of 1RM (@65%1RM_POWER_SNATCH - @70%1RM_POWER_SNATCH)\nSet 4: 2 reps at 70-75% of 1RM (@70%1RM_POWER_SNATCH - @75%1RM_POWER_SNATCH)\nSet 5: 2 reps at 75-80% of 1RM (@75%1RM_POWER_SNATCH - @80%1RM_POWER_SNATCH)\nSets 6-9: 1 rep at 80-85% of 1RM (@80%1RM_POWER_SNATCH - @85%1RM_POWER_SNATCH)\n\nProgression:\nW1, W2, W3: Same format and volume throughout the 3 weeks. Load will increase by 2.5% on sets 6-9 only, sets 1-5 work as primers. (Current)\nW4: Transition week.\n----------------------------------\nRead more about how weightlifting is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Power Snatch",
+              "kind": "youtube",
+              "src": "https://youtu.be/kH42wrujqvM"
+            }
+          ]
+        },
+        {
+          "title": "S1: ABSOLUTE STRENGTH - Squat",
+          "description": "Absolute Strength, Anterior lower-body (Squat)\n\na. 5 sets, Rest 3 minutes between sets\n4 Back squats performed as 2.2 (30 sec rest between clusters)\n\nNote: “2.2\" means you will perform 4 reps as 2 clusters of 2 reps, with 30 seconds of rest within the cluster.\n\nLoad: “Straight sets” - All sets are performed at 75-80% of 1RM (@75%1RM_BACKSQ - @80%1RM_BACKSQ), choose one weight in that range and keep it for all sets. Make sure to auto-regulate based on how you feel.\n\nSquat tip video: https://www.instagram.com/p/DbqeA29ssu0/?hl=en\n\nTempo: (Back squat) Controlled decent, no pause in the bottom position. As aggressive and strong upwards as possible. Rest as needed in the top. (20X1)\n\nProgression:\nW1, W2, W3: Same format and volume throughout the 3 weeks. Load will increase by 2.5% weekly. (Current)\nW4: Transition week.\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Back squat",
+              "kind": "youtube",
+              "src": "https://youtu.be/ZJwaCdbY3wo"
+            }
+          ]
+        },
+        {
+          "title": "S1: STRENGTH ENDURANCE - Press/Pull",
+          "description": "Strength Endurance, Anterior + Posterior upper-body (Horizontal press + Vertical pull)\n\nElite\na. 15 min EMOM\nMin 1: 3 Rope-climbs (2 Legless + 1 Regular)\nMin 2: 12 Double DB Bench Press (2x32.5/22.5kg │ 2x70/50lbs)\nMin 3: Rest\n\nRx\na. 15 min EMOM\nMin 1: 3 Rope-climbs*\nMin 2: 9 Double DB Bench Press (2x32.5/22.5kg │ 2x70/50lbs)\nMin 3: Rest\n\n*Option: perform the first rep legless. \n\nIntermediate\na. 15 min EMOM\nMin 1: 1-3 Rope-climbs\nMin 2: 12 Double DB Bench Press (2x22.5/15kg │ 2x50/35lbs)\nMin 3: Rest\n\nScaled:\na. 15 min EMOM\nMin 1: 3-4 Lying-to-standing Rope-climbs\nMin 2: 12 Double DB Bench Press (2x17.5/12.5kg │ 2x40/30lbs)\nMin 3: Rest\n\nStruggle with Rope-climbs?  Follow the progressions found in the attached PDF.\n\nProgression: \nW1,W2,W3: Various format across the 3 weeks. (Current)\nW4: Transition week.\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Legless Rope-Climb",
+              "kind": "youtube",
+              "src": "https://youtu.be/Y1TYeeurt3M"
+            },
+            {
+              "title": "Rope-Climbs",
+              "kind": "youtube",
+              "src": "https://youtu.be/H3yKQ8WreNs"
+            },
+            {
+              "title": "Lying to standing Rope-climbs",
+              "kind": "youtube",
+              "src": "https://youtu.be/V8uAjXtPCIU"
+            },
+            {
+              "title": "DB Bench press",
+              "kind": "youtube",
+              "src": "https://youtu.be/joqcAB9OalY"
+            }
+          ]
+        },
+        {
+          "title": "S1: (OPTIONAL) STRENGTH ACCESSORY",
+          "description": "(Optional) Strength Accessory, Core\n\na. 2 rounds for quality:\nA \"tough\" set of Plank against the wall\nA \"tough\" set of Heavy DB Suit Case Carry (right arm)\nA \"tough\" set of Heavy DB Suit Case Carry (left arm)\nA \"tough\" set of Chaos Pallof Press (right side)  (2.5kg plate)\nA \"tough\" set of Chaos Pallof Press (left side) (2.5kg plate)\n\nLoad: (Suit case carry)\nElite: 45/32.5kg │ 100/70lbs\nRX: 40/27.5kg │ 90/60lbs\nIntermediate: 32.5/22.5kg │ 70/50lbs\n\nA \"tough\" set: Stop 5-10 sec before failure.",
+          "attachments": [
+            {
+              "title": "Pallor Chaos Press",
+              "kind": "youtube",
+              "src": "https://youtu.be/LVfXlmP1b3w"
+            },
+            {
+              "title": "Single arm farmer Carry",
+              "kind": "youtube",
+              "src": "https://youtu.be/esgeBggt1fo"
+            },
+            {
+              "title": "Wall Plank",
+              "kind": "youtube",
+              "src": "https://youtu.be/9XfVCdbobwc"
+            }
+          ]
+        },
+        {
+          "title": "S2: CONDITIONING",
+          "description": "Conditioning, Run - 5k specific\n\na. Warm-Up\n1 mile (1.6km) Run\nIntensity: \"Building the basement\" (“Easy” - Conversational pace │ Z2 │ RPE 3-4)\n\n-Then-\n\n1 set of:\n1 length Forward pogos\n1 length Side ways pogos\n1 length Side ways pogos (other side)\n1 length Backward pogos\n1 length High knees\n1 length Butt-kick\n1 length A-Skip*\n1 length B-Skip*\n(1 length = 7.5m / 25ft)\n*Note: If you've never tried these before - they are hard and you might not nail them in the first try.\n\nb. Main set\n4 sets, \n1000m Run (at estimated 5k pace │ RPE 8)\n- 2 min Easy Jog/Walk*-\n\n-Directly into-\n\n4 sets, \n400m Run (Estimated 5k pace or slightly faster │ RPE 9)\n-2 min Easy jog/Walk*- \n\n*Note: Jog the rest if you can. If jogging costs you your splits, walk.\n\nScaled (newer runners): 3 sets of 1000m + 3 sets of 400m.\n\nc. (Optional) 5-10 min Easy jog/Walk/Active recovery\n\nProgression: (volume progression)\nW1: 4 sets of 1000m + 4 sets of 400m. (Current)\nW2: 5 sets of 1000m + 6 sets of 200m. \nW3: 5km TT.  \nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Pogos (Forward, Side, Backwards)",
+              "kind": "youtube",
+              "src": "https://youtu.be/tcA4iydTQpQ"
+            },
+            {
+              "title": "High Knees",
+              "kind": "youtube",
+              "src": "https://youtu.be/CzF5Qq5XWOQ"
+            },
+            {
+              "title": "A-Skips",
+              "kind": "youtube",
+              "src": "https://youtu.be/IbksixuZato"
+            },
+            {
+              "title": "Butt kicks / Heel to butt",
+              "kind": "youtube",
+              "src": "https://youtu.be/Q0IPB9etQ-o"
+            },
+            {
+              "title": "B-skips",
+              "kind": "youtube",
+              "src": "https://youtu.be/PgiUuleb9LA"
+            }
+          ]
+        }
+      ],
+      "empty": false
+    },
+    {
+      "date": "2026-12-29",
+      "weekday": "MAR",
+      "day_number": 29,
+      "date_label": "Martedi 29 Dicembre",
+      "is_today": false,
+      "sections": [
+        {
+          "title": "S1: WARM-UP - Gymnastics",
+          "description": "Warm up \n\na. (Optional) General prep: \n10.10.10 Wrist Matrix (10 in each direction)\n10/10 Elbow on knee External DB rotation \n\nb. (Optional) Metabolic prep: \n500m Ski performed as 250m Easy, 150m Moderate, 100m Hard. \n\nc. Specific prep:\n1-2 rounds:\n10 Ring rows\n10 Push-ups (Elevate hands if needed)\n\n-Then-\n\n1-2 rounds:\n5/5 Lateral Ring rows\n5 Pike Push-ups (Elevate head if needed)",
+          "attachments": [
+            {
+              "title": "Single arm lat ring row",
+              "kind": "youtube",
+              "src": "https://youtu.be/HZ3EgPhyteg"
+            },
+            {
+              "title": "Pike HSPU (HSPU series)",
+              "kind": "youtube",
+              "src": "https://youtu.be/Fdxwjq54fm4"
+            },
+            {
+              "title": "3 way wrist warm up",
+              "kind": "youtube",
+              "src": "https://youtu.be/OWjsM7rqtlY"
+            },
+            {
+              "title": "DB external rotations",
+              "kind": "youtube",
+              "src": "https://youtu.be/2tUyRWwtdds"
+            },
+            {
+              "title": "Push ups",
+              "kind": "youtube",
+              "src": "https://youtu.be/RhX1qB0G-iI"
+            },
+            {
+              "title": "Elevated Push ups",
+              "kind": "youtube",
+              "src": "https://youtu.be/3_cnFQSSiu4"
+            },
+            {
+              "title": "Ring Rows",
+              "kind": "youtube",
+              "src": "https://youtu.be/TY4jHSrPTdg"
+            },
+            {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
+            }
+          ]
+        },
+        {
+          "title": "S1: RELATIVE STRENGTH/GYMNASTICS - Press",
+          "description": "(Relative) Strength / Gymnastics, Press\n\na. Build-up to 6RM Wall Facing HSPU\n\nDifficulty: Start your first sets at an easy level, then build up progressively using the guidelines below.\nTo make the movement easier:\nReduce the range of motion by elevating your head with AbMats.\nReduce the load by performing Pike Push-Ups with your feet elevated, if possible.\nTo make the movement harder:\nIncrease the range of motion by elevating your hands on plates (deficit).\nIncrease the load by adding weight, such as a weighted vest.\n\nb. Back-off sets\n(Option #1 - if you performed WF HSPU in part \"a\")\n3 sets, going every 2nd minute:\nA “tough” set of Kipping HSPU (back to wall) using the height found in part “a”.\n\n(Option #2 - if you performed Pike HSPU in part \"a\")\n3 sets, going every 2nd minute:\nA “tough” set of Pike Push-ups at a slightly easier difficulty than the height found in part “a” (reduce range of motion or load to get 6+ reps per set).\n\nA \"tough\" set: Stop 1-3 reps before failure. \n\nProgression: (linear progression)\nW1: 6RM + back-off sets (Current)\nW2: 4RM + back-off sets\nW3: 2RM + back-off sets\nW4: Transition week\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Deficit pike HSPU (HSPU series)",
+              "kind": "youtube",
+              "src": "https://youtu.be/Q6BBXch6H4w"
+            },
+            {
+              "title": "Kipping Deficit HSPU",
+              "kind": "youtube",
+              "src": "https://youtu.be/KAdf7LGUGMg"
+            },
+            {
+              "title": "Wall facing HSPU",
+              "kind": "youtube",
+              "src": "https://youtu.be/sBW0Pt4byR8"
+            },
+            {
+              "title": "Kipping Deficit HSPU",
+              "kind": "youtube",
+              "src": "https://youtu.be/p--b0tfhSBI"
+            },
+            {
+              "title": "Deficit Wall Facing HSPU",
+              "kind": "youtube",
+              "src": "https://youtu.be/DXSZp-dNTKA"
+            },
+            {
+              "title": "Pike HSPU (HSPU series)",
+              "kind": "youtube",
+              "src": "https://youtu.be/Fdxwjq54fm4"
+            }
+          ]
+        },
+        {
+          "title": "S1: CONDITIONING - Threshold",
+          "description": "Conditioning, “Raising the ceiling” (Threshold │ 80-85% effort │ Heavy-Severe intensity domain) + Gymnastics (Pull) + Weightlifting (Light-Mod. tension / clean variation)\n\nElite\na. 2-2-2-3 min Intervals\n12 Toes to bar\n12 Chest to Bar \n+ Max Power cleans (61/38kg │ 135/85lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 Power cleans.\n\nRX \na. 2-2-2-3 min Intervals\n10 Toes to bar\n10 Chest to Bar \n+ Max Power cleans (52/35kg │ 115/75lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 power cleans.\n\nIntermediate\na. 2-2-2-3 min Intervals\n10 Toes to bar\n10 Chest to Bar \n+ Max Power cleans (43/30kg │ 95/65lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 power cleans.\n\nScaled\n(Option #1)\na. 2-2-2-3 min Intervals\n10 Knees to chest\n10 Pull-ups \n+ Max Power cleans (43/30kg │ 95/65lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 power cleans.\n\n(Option #2)\nStruggle with TTB/C2B?  Follow the progressions found in the attached PDF.\n\nFlow: You have 4 intervals of 2 minutes of work followed by 1 minute of rest. Start each interval with the gymnastics, then accumulate as many Power cleans as possible in the remaining time.\nThe 4th and final interval is 3 minutes long. If you accumulate 60 Power Cleans before it ends, the workout stops.\n\nIntensity: RPE 8 │ “Threshold” │ “Highest sustainable effort” │ Heavy-Severe intensity domain │  Z4\n\nScore: Time to complete the entire workout (including rest time), or reps of power cleans completed at the end of the time cap (Make sure to put a comment with what level you completed the workout at).\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Kipping Pull ups",
+              "kind": "youtube",
+              "src": "https://youtu.be/plWVwbzvqlA"
+            },
+            {
+              "title": "Butterfly C2B (slow mo)",
+              "kind": "youtube",
+              "src": "https://youtu.be/nbO0mlj0XZA"
+            },
+            {
+              "title": "Kipping Knees to Chest",
+              "kind": "youtube",
+              "src": "https://youtu.be/7_Ofk0tcbTw"
+            },
+            {
+              "title": "Power Cleans",
+              "kind": "youtube",
+              "src": "https://youtu.be/iYqqw0w83Xs"
+            },
+            {
+              "title": "TTB",
+              "kind": "youtube",
+              "src": "https://youtu.be/k5Upt8kXoOg"
+            }
+          ]
+        },
+        {
+          "title": "S1: (OPTIONAL) CONDITIONING - VO2max",
+          "description": "(Optional) Conditioning, “Lifting the roof” (VO2 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\na. 4 min AMRAP: 750/600m Ski + Max burpees to platform\n-2 min rest-\n3 min AMRAP: 500/400m Ski + Max burpees to platform\n-2 min rest-\n2 min AMRAP: 250/200m Ski + Max burpees to platform\n-2 min rest-\n1 min AMRAP: 125/100m Ski + Max burpees to platform \n\nScore: Burpees to platform accumulated.\n\nProgression: \nW1,W2,W3: Various pyramidal format across the 3 weeks. (Current)\nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Burpee to ski erg platform",
+              "kind": "youtube",
+              "src": "https://youtu.be/LJv2pMvHeM0"
+            },
+            {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
+            }
+          ]
+        },
+        {
+          "title": "S1: (OPTIONAL) STRENGTH ACCESSORY",
+          "description": "(Optional) Strength Accessory, Grip\n\na.  3 sets of:\nA “tough” set of (Towel) Deadhang\n-30 sec rest-\nA “tough” set of Pinch plate Hold\n-30 sec rest-\n\nA \"tough\" set: Stop 2-4 sec before failure. Aim to get 30+s per set.\n\n(Suggested) Difficulty/Load: \n[Deadhang]\n(Elite+RX) Hang in towels or on fat / Pin grips\n(Intermediate) Bodyweight\n\n[Pinch plate] This is highly dependent of the plate width. Choose accordingly. \n(Elite) 20/15kg ⎸ 45/35lbs plate\n(RX) 15/10kg ⎸ 35/25lbs plate \n(Intermediate) 10/5kg ⎸ 25/15lbs plate",
+          "attachments": [
+            {
+              "title": "Pin Hang",
+              "kind": "youtube",
+              "src": "https://youtu.be/unaDTy1hFks"
+            },
+            {
+              "title": "Fat grip hang",
+              "kind": "youtube",
+              "src": "https://youtu.be/87IRfMTBe7g"
+            },
+            {
+              "title": "Dead hang",
+              "kind": "youtube",
+              "src": "https://youtu.be/qYz7wEp9zVg"
+            },
+            {
+              "title": "Plate pinch hold",
+              "kind": "youtube",
+              "src": "https://youtu.be/XrAlA4cvH6k"
+            },
+            {
+              "title": "Towel Hang",
+              "kind": "youtube",
+              "src": "https://youtu.be/ujEV_atrW2o"
+            }
+          ]
+        },
+        {
+          "title": "S1: (TEAM VERSION) CONDITIONING",
+          "description": "Note: One of the reasons most of us fall in love with CrossFit is the community aspect.\nIt’s being surrounded by others whom are like minded in an environment that brings out the best in us.\nPushing hard in training with a group can for some feel more enjoyable and can often give that extra kick needed to perform better.\nThe \"Team Edition\" add-ons to the program is for those who wishes to do team competitions now and in the future.\nThis will give those of you who might consider going team a structured session that will be based around synchro coordination, team workouts, relays & worm specific training. All elements that are key in creating a successful team.\n\nIt can be hard to coordinate training with 3 others and the program is therefore build in a way that the team session fits in with the rest of the weekly program, so that we make sure you hit everything you need to weekly.\n\nThis piece is to be done instead of the original engine piece.\n_________________________________________\nConditioning, Team of 4\n\na. 2-2-2-3 min Intervals\n12 Sync. Toes to bar (M/F Pairs, at the same time)\n12 Sync. Chest to Bar (M/F Pairs, at the same time)\n+ max Conga line Power Cleans (52/35kg │ 115/75lbs) in the remaining time of each intervals (All 4)\n\nCap: The workout stops when you accumulate 60 power cleans.",
+          "attachments": []
+        },
+        {
+          "title": "S2: CONDITIONING",
+          "description": "Conditioning,  Row and Ski - “Raising the ceiling” (Tempo │ 70-75% effort │ Heavy intensity domain │ Z3)\n\na. Warm-Up \n3 rounds\n1 minute Row (easy)\n1 minute Ski (easy)\n\nNote: Use the format above to dial in technique on both machine while remaining at low intensity. \nRowing tip video: https://www.instagram.com/p/DLPCfFsqFnY/?hl=en\nSki tip video: https://www.instagram.com/reel/DZsNNKCIqnf/\n\nb. Main set (Tempo)\n3-4 sets,\n10 min AMRAP / 2 min rest\n1000m Row (Slightly slower than 5km pace │ RPE 6)\n1000m Ski  (Slightly slower than 5km pace │ RPE 6)\n+ Max bodyweight Step-ups (20\"/50cm) in the remaining time\n\nIntensity: RPE 6 / “Uncomfortable” / Heavy intensity domain / Z3.\n\nProgression: (variety + volume progression)\nW1: 3-4 x 10 min / 2 min rest (Current)\nW2: 3-4 x 12 min / 2 min rest\nW3: 2-3 x 15 min / 3 min rest\nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Rowing",
+              "kind": "youtube",
+              "src": "https://youtu.be/qE47GDXPQDY"
+            },
+            {
+              "title": "Step ups",
+              "kind": "youtube",
+              "src": "https://youtu.be/-0DPpqIWww4"
+            },
+            {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
+            }
+          ]
+        }
+      ],
+      "empty": false
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "MER",
+      "day_number": 30,
+      "date_label": "Mercoledi 30 Dicembre",
+      "is_today": false,
+      "sections": [
+        {
+          "title": "S1: WARM-UP - Jerk",
+          "description": "Warm up \n\na. (Optional) Mobility: \n60/60 sec Dynamic Anterior hip stretch\n30 sec Anterior Upper stretch \n10/10 Ring OH lateral stretch \n\nb. (Optional) Specific prep: \n1-2 rounds (light DB's):\n10 Alt. DB Z-Press\nBanded ATWY shoulder routine (10 of each)\n10 Double DB Pull-overs \n\nc. Jerk specific prep (empty barbell)\n5 Push Press (2 sec pause in the dip & OH)\n-rest as needed-\n5 Push Jerk (2 sec pause in the dip & OH)\n-rest as needed-\n5 Split Jerk (2 sec pause in the dip & the split)\n-rest as needed-\n5 Split Jerk (2 sec pause in the split)\n-rest as needed-\n5 Split Jerk (no pause)\n\nd. (Optional) Absolute-speed primer:\n5 sets of 3 Broad Jump for distance\n-rest as needed bw reps-\n\nNote: This piece is optional. Do it only if you have time. It serves as a primer for the strength-speed and absolute strength pieces that follow. By working on your rate of force development and speed, we prime the nervous system for the efforts to come.",
+          "attachments": [
+            {
+              "title": "Lateral OH ring glide",
+              "kind": "youtube",
+              "src": "https://youtu.be/1H_1gkl_a-Y"
+            },
+            {
+              "title": "Banded ATWY",
+              "kind": "youtube",
+              "src": "https://youtu.be/yY_ocgaYfXY"
+            },
+            {
+              "title": "Consecutive Broad jumps",
+              "kind": "youtube",
+              "src": "https://youtu.be/7X_5disXM80"
+            },
+            {
+              "title": "Dynamic anterior hip stretch",
+              "kind": "youtube",
+              "src": "https://youtu.be/M5nRWGwU_f0"
             },
             {
               "title": "Anterior stretch",
@@ -62,55 +434,45 @@
               "src": "https://youtu.be/KIm_x7dpQAc"
             },
             {
-              "title": "Back bridge",
+              "title": "DB Pull overs",
               "kind": "youtube",
-              "src": "https://youtu.be/JPRIeYgDslg"
+              "src": "https://youtu.be/wuegk_Qh4Xk"
             },
             {
-              "title": "Split Jerk (Alt. between pressing from the front and from the back on each rep)",
+              "title": "Split jerk with a 2 sec pause in the split",
               "kind": "youtube",
-              "src": "https://youtu.be/WZ2lhKdQEYs"
+              "src": "https://youtu.be/lYKwtAJPDHA"
             },
             {
-              "title": "Push Jerk (Alt. between pressing from the front and from the back on each rep)",
+              "title": "Split jerks (No pauses)",
               "kind": "youtube",
-              "src": "https://youtu.be/xmIHeo-pmFA"
+              "src": "https://youtu.be/iDUc1xt2EGY"
             },
             {
-              "title": "Push Press (Alt. between pressing from the front and from the back on each rep)",
+              "title": "Alternating DB's Z-Press",
               "kind": "youtube",
-              "src": "https://youtu.be/XJwK7r1WIe0"
+              "src": "https://youtu.be/8LAKVvfEHQo"
             },
             {
-              "title": "Strict Press (Alt. between pressing from the front and from the back on each rep)",
+              "title": "Push Jerk with 2 sec pause in the dip and in the catch",
               "kind": "youtube",
-              "src": "https://youtu.be/lLmk_fM7nG0"
+              "src": "https://youtu.be/tjq1-CL_1v8"
             },
             {
-              "title": "Ski",
+              "title": "Push Press with a 2 sec pause in the dip and in the overhead position",
               "kind": "youtube",
-              "src": "https://youtu.be/wunfbZl354o"
-            },
-            {
-              "title": "Chaos split press",
-              "kind": "youtube",
-              "src": "https://youtu.be/TYLDpvlVXks"
+              "src": "https://youtu.be/1rvK3wzTNkQ"
             }
           ]
         },
         {
-          "title": "STRENGTH-SPEED (Press)",
-          "description": "Strength-Speed / \"Power\" / Weightlifting, Split Jerk (Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week gives you a break from the last 3 weeks of progression and an opportunity to change the training stimulus — not just through lighter loads, but also through different exercise variations and set-ups.\nThis week, we'll be working on our capacity. This means we will continue working on the Split Jerk, but with moderate-to-heavy loads and a higher volume of repetitions. Make sure to keep moving fast while maintaining good technique and positions.\n----------------------------------\na. 5 sets, going every 45 sec: 4 Shoulder to OH from the floor (weight #1)\n- 2 min rest-\n5 sets, going every 45 sec: 6 Shoulder to OH from the floor (weight #2)\n- 2 min rest-\n5 sets, going every 45 sec: 8 Shoulder to OH from the floor (weight #3)\n\nLoads:\n(Elite)\nweight #1: ♂ 84kg/185lbs ⎹ ♀ 56kg/125lbs\nweight #2: ♂ 70kg/155lbs ⎹ ♀ 48kg/105lbs\nweight #3: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\n\n(Rx)\nweight #1: ♂ 70kg/155lbs ⎹ ♀ 48kg/105lbs\nweight #2: ♂ 61kg/135lbs ⎹ ♀ 38kg/85lbs\nweight #3: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\n\n(Intermediate)\nweight #1: ♂ 61kg/135lbs ⎹ ♀ 38kg/85lbs\nweight #2: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\nweight #3: ♂ 43kg/95lbs ⎹ ♀ 30kg/65lbs\n\nShoulder to OH means you can perform push presses, push jerks, or split jerks. Choose based on your ability, your technique, and the weight on the bar.\n\nProgression:\nW1: 3RM + back-off sets \nW2: 2RM + back-off sets\nW3: 1RM + back-off sets\nW4: Transition week (capacity bias) (current)\n----------------------------------\nRead more about how we develop weightlifting in the attached document.",
+          "title": "S1: STRENGTH-SPEED / WEIGHTLIFTING - Split Jerk",
+          "description": "Strength-Speed / \"Power\" / Weightlifting, Split Jerk (Press)\n\na. 9 sets, going every 90-120 sec:\nSets 1-2 3 (1.1.1) Split Jerk \nSets 3-5: 2 (1.1) Split Jerk\nSets 6-9: 1 Split Jerk\n\n\"1.1.1\" means the 3 reps are performed as singles with a reset between reps, and not touch-and-go. If jerk blocks are available, you can drop the bar between reps.\n\nLoad: The following percentages are averages to aim for in week 1. Make sure each set is performed with good technique and positions before increasing the weight on the next set.\nSet 1: 3 reps at 55-60% of 1RM (@55%1RM_SPLIT_JERK - @60%1RM_SPLIT_JERK)\nSet 2: 3 reps at 60-65% of 1RM (@60%1RM_SPLIT_JERK - @65%1RM_SPLIT_JERK)\nSet 3: 2 reps at 65-70% of 1RM (@65%1RM_SPLIT_JERK - @70%1RM_SPLIT_JERK)\nSet 4: 2 reps at 70-75% of 1RM (@70%1RM_SPLIT_JERK - @75%1RM_SPLIT_JERK)\nSet 5: 2 reps at 75-80% of 1RM (@75%1RM_SPLIT_JERK - @80%1RM_SPLIT_JERK)\nSets 6-9: 1 rep at 80-85% of 1RM (@80%1RM_SPLIT_JERK - @85%1RM_SPLIT_JERK)\n\nProgression:\nW1, W2, W3: Same format and volume throughout the 3 weeks. Load will increase by 2.5% on sets 6-9 only, sets 1-5 work as primers. (Current)\nW4: Transition week.\n----------------------------------\nRead more about how weightlifting is developed in our program in attached document.",
           "attachments": [
             {
-              "title": "Push jerks",
+              "title": "Split Jerk",
               "kind": "youtube",
-              "src": "https://youtu.be/zxAb-1H70tg"
-            },
-            {
-              "title": "Push Press",
-              "kind": "youtube",
-              "src": "https://youtu.be/SUbFxCr2uF0"
+              "src": "https://youtu.be/5J0qPZTBYp0"
             },
             {
               "title": "Split jerks (No pauses)",
@@ -120,190 +482,72 @@
           ]
         },
         {
-          "title": "STRENGTH ENDURANCE (Pull)",
-          "description": "Strength Endurance/Hypertrophy, Posterior Upper Body (Pull)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week, strength endurance formats will be more oriented toward bodybuilding and hypertrophy, working the same muscle groups as before but in a more isolated, less sport-specific set-up.\n----------------------------------\na. 5 sets, going every 2nd minute:\nA \"tough \"set of double DB Incline biceps curls\n\nTempo: 30X1 (Voluntarily slow on the descent, no pause at the bottom, as fast & strong as possible on the way up, short pause at the top).\n\nA \"tough\" set: stop 2-4 reps before failure. Aim to get 6+ reps per set.\n\n(Suggested) Load: \n[Elite] 2x15/10kg ⎸ 2x35/20lbs\n[RX] 2x12.5/7.5kg ⎸ 2x30/15lbs\n[Intermediate] 2x10/5kg ⎸ 2x20/10lbs\n\nProgression:\nW1: 4x12.\nW2: 4x10 (Heavier).\nW3: 4x8 (Heavier). \nW4: Transition Week (current)\n----------------------------------\nRead more about how strength is developed in our program in the attached document.",
+          "title": "S1: ABSOLUTE STRENGTH - Hinge",
+          "description": "Absolute Strength, Posterior lower-body (Deadlift)\n\na. 5 sets, Rest 3 minutes between sets\n4 Deadlifts performed as 2.2 (30 sec rest between clusters)\n\nNote: “2.2\" means you will perform 4 reps as 2 clusters of 2 reps, with 30 seconds of rest within the cluster.\n\nLoad: “Straight sets” - All sets are performed at 75-80% of 1RM (@75%1RM_DEADLIFT-@80%1RM_DEADLIFT), choose one weight in that range and keep it for all sets. Make sure to auto-regulate based on how you feel.\n\nDeadlift tip video: https://www.instagram.com/p/DZ-0wgoRYz2/?hl=en\n\nTempo: (Deadlift) Controlled decent, Touch&Go at the floor. As aggressive and strong upwards as possible. Rest as needed in the top. (20X1)\n\nProgression:\nW1, W2, W3: Same format and volume throughout the 3 weeks. Load will increase by 2.5% weekly. (Current)\nW4: Transition week.\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
           "attachments": [
             {
-              "title": "Incline bicep curls",
+              "title": "Deadlift",
               "kind": "youtube",
-              "src": "https://youtu.be/XINKz9UKFq8"
+              "src": "https://youtu.be/x0k5M5AE80M"
             }
           ]
         },
         {
-          "title": "RELATIVE STRENGTH ENDURANCE / GYMNASTICS (Press)",
-          "description": "(Relative) Strength Endurance / Gymnastics, Press (Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. After 3 weeks of relative strength endurance work in sport-specific set-ups, we will deload with more isolated exercises and a reduced-volume format.\n----------------------------------\nElite\na. 5 sets, going every 2nd minute:\n15 Hand Release Push-ups + 100ft (30m) double DB OH Carry (♂ 2x22.5kg/2x50lbs ⎹ ♀2x15kg/2x35lbs)\n\nRX:\na. 5 sets, going every 2nd minute:\n12 Hand Release Push-ups + 50ft (15m) double DB OH Carry (♂ 2x22.5kg/2x50lbs ⎹ ♀2x15kg/2x35lbs)\n\nIntermediate:\na. 8 sets, going every 2nd minute:\n9 Hand Release Push-ups + 50ft (7.5m) double DB OH Carry (♂ 2x17.5kg/2x40lbs ⎹ ♀2x12.5kg/2x30lbs)\n\nScaled\na. 10 sets, going every minute:\n2-5 Hand Release Push-ups + 25ft (7.5m) double DB OH Carry (♂ 2x17.5kg/2x40lbs ⎹ ♀2x12.5kg/2x30lbs)\n----------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "title": "S1: STRENGTH ENDURANCE - Pull",
+          "description": "Strength Endurance, Posterior upper-body (Pull)\n\na. 4 sets, 2 min rest between sets: \n20 sec of Yielding Top of Pull-up Hold\n-Directly into-\nA “tough” set of Inverted Rows\n\nA \"tough\" set: Stop 2-4 reps before failure. \n\nDifficulty:\n[Yielding Pull-up] \n(Elite) Weighted.\n(Rx) Bodyweight.\n(Intermediate) Low-bar pull-up variation.\n\n[Inverted] Aim get 10+ reps per set.\n(Elite) Weighted, using a weighted vest.\n(Rx+ Intermediate) Bodyweight, the higher the bar the easier, the lower the harder.\n\nProgression:\nW1, W2, W3: Same volume and format across the 3 weeks. (Current)\nW4: Transition Week\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
           "attachments": [
             {
-              "title": "DB OH Carry",
+              "title": "Low Bar Pull-Up Hold",
               "kind": "youtube",
-              "src": "https://youtu.be/XtWxrK-HrWA"
+              "src": "https://youtu.be/wN3Hv5T3nys"
             },
             {
-              "title": "Hand release push ups",
+              "title": "Chin over bar hold + Inverted Rows",
               "kind": "youtube",
-              "src": "https://youtu.be/V6VYTJtHFDc"
+              "src": "https://youtu.be/WZmYpjDzGfc"
             }
           ]
         },
         {
-          "title": "CONDITIONING (Threshold)",
-          "description": "Conditioning, “Raising the ceiling” (Threshold intervals │ 75-85% effort │ Heavy-Severe intensity domain)\n\nElite\n12 min AMRAP*\nUnbroken \"RC\" Complex [1 Legless Rope-climb + 1 Rope-climb] (See demo)\n50 Double unders\n\n*Every 2nd minute (including 0:00), perform 50ft (15m) of Sled Push (Mod.-Heavy)\n\nRX:\n12 min AMRAP*\n2 Rope-climbs\n50 Double unders\n\n*Every 2nd minute (including 0:00), perform 50ft (15m) of Sled Push (Mod.-Heavy)\n\nIntermediate:\n12 min AMRAP*\n1 Rope Climb \n25 Double unders\n1 Rope Climb\n25 Double unders\n\n*Every 2nd minute (including 0:00), perform 50ft (15m) of Sled Push (Mod.-Heavy)\n\nScaled:\n12 min AMRAP*\n2 Lying to standing Rope-Climbs\n50 Single unders\n\n*Every 2nd minute (including 0:00), perform 50ft (15m) of Sled Push (Mod.-Heavy)\n\nSled Push weight: Surface dependent. Choose a weight that lets you complete the 50ft in under 30 seconds..\n\nSled push alternatives: Perform 10 reps of double DB Step-ups (20'/50cm)\n(Elite)+(Rx) ♂ 2x22.5kg/50lbs ⎹ ♀ 2x15kg/35lbs\n(Intermediate) ♂ 2x17.5kg/40lbs ⎹ ♀ 2x12.5kg/30lbs\n(Scaled) ♂ 2x15kg/35lbs ⎹ ♀ 2x10kg/20lbs\n\nFlow explained: \nStart with 50ft of Sled Push, then begin the AMRAP of Rope Climbs and Double Unders. Every 2 minutes (at 2:00, 4:00, and so on), stop and perform another 50ft of Sled Push, then return to the AMRAP where you left off. Continue this pattern for 12 minutes (you will complete 6 × 50ft of Sled Push in total).\n\nStruggle with Rope-climbs?  Follow the progressions found in the attached PDF.\n\nScore: Rounds and reps completed in the AMRAP of rope-climbs and Double unders (Make sure to put a comment with what level you completed the workout at)\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "title": "S1: (OPTIONAL) STRENGTH ENDURANCE - Unilateral",
+          "description": "(Optional) Strength Endurance, Anterior lower-body (Unilateral)\n\nOptional: I've made this piece of the day optional so that you can choose to reduce session duration if you lack time and/or energy.\n----------------------------------------\na. 45 sec ON / 45 sec OFF until having accumulated 90m of Back Rack walking lunges (from the floor)\n\nNote: If possible perform the 90m in section of 25ft/7.6m. 90m is 6 times 50ft/15m (7.6m out and 7.6m back). \n\nLoad:\n(Elite) 70/48kg ⎸ 155/105lbs\n(Rx) 61/38kg ⎸ 135/85lbs\n(Intermediate) 52/35kg ⎸ 115/75lbs\n(Scaled) 43/30kg ⎸ 95/65lbs\n\nProgression: \nW1,W2,W3: Same format and volume across the 3 weeks, with change in barbell placement (Back rack→Front rack→Overhead). (Current)\nW4: Transition week.\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
           "attachments": [
             {
-              "title": "Single under",
+              "title": "Barbell Back Rack Walking Lunges",
               "kind": "youtube",
-              "src": "https://youtu.be/-fb_KBsYKwo"
-            },
-            {
-              "title": "Rope-Climbs",
-              "kind": "youtube",
-              "src": "https://youtu.be/H3yKQ8WreNs"
-            },
-            {
-              "title": "Double unders",
-              "kind": "youtube",
-              "src": "https://youtu.be/oh8IStc8tzE"
-            },
-            {
-              "title": "Sled push",
-              "kind": "youtube",
-              "src": "https://youtu.be/eB1vgnXW5G8"
-            },
-            {
-              "title": "Sled Push (Hyrox style)",
-              "kind": "youtube",
-              "src": "https://youtu.be/zBoaP132P24"
-            },
-            {
-              "title": "Lying to standing Rope-climbs",
-              "kind": "youtube",
-              "src": "https://youtu.be/V8uAjXtPCIU"
-            },
-            {
-              "title": "DB Farmer Step ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/NNLGmuju7DQ"
-            },
-            {
-              "title": "RC complex ( 1 legless + 1 Regular)",
-              "kind": "youtube",
-              "src": "https://youtu.be/CJTjduFEcQE"
+              "src": "https://youtu.be/IrST1mGDQGE"
             }
           ]
         },
         {
-          "title": "(OPTIONAL) STRENGTH ACCESSORY",
-          "description": "(Optional) Strength Accessory\n\na. 2-3 sets,\nA “Tough” set DB Shrugs\n-Rest 1 minute-\nA “Tough” set Banded Pull aparts or Face pulls\n-Rest 1 minute-\n\nLoad: (DB shrugs)\nTo give you a rough idea of loads, see below: \n[Elite] 2x40/27.5kg ⎸ 2x90/60lbs\n[RX] 2x32.5/22.5kg ⎸ 2x70/50lbs\n[Intermediate] 2x22.5/15kg ⎸ 2x50/35lbs",
+          "title": "S1: (OPTIONAL) STRENGTH ACCESSORY",
+          "description": "(Optional) Strength Accessory, Elbows flexors + extensors\n\na. 3 sets, \nA “tough” set of Wall supported bicep curls\n-Directly into-\nA “max” set of Tricep press down (Cable or Bands)\n-1:30 min between sets\n\nA \"tough\" set: Stop 2-4 reps before failure. Aim to get 10+ reps per set.\n\nA \"max\" set: Push each set to failure.\n\n(Suggested) Load: \n[Elite] 2x15/10kg ⎸ 2x35/20lbs\n[RX] 2x12.5/7.5kg ⎸ 2x30/15lbs\n[Intermediate] 2x10/5kg ⎸ 2x20/10lbs",
           "attachments": [
             {
-              "title": "Banded pull apart",
+              "title": "Wall supported bicep curls",
               "kind": "youtube",
-              "src": "https://youtu.be/polViRSRkyw"
+              "src": "https://youtu.be/_BJ2ZciEBbs"
             },
             {
-              "title": "DB Shrugs",
+              "title": "Banded tricep extensions",
               "kind": "youtube",
-              "src": "https://youtu.be/olPvm7Oyk3c"
+              "src": "https://youtu.be/isR1oxwM2uo"
             },
             {
-              "title": "Face pull",
+              "title": "Tricep press down (kneeling)",
               "kind": "youtube",
-              "src": "https://youtu.be/yoOsPf5O5Wc"
-            }
-          ]
-        }
-      ],
-      "empty": false
-    },
-    {
-      "date": "2026-12-22",
-      "weekday": "MAR",
-      "day_number": 22,
-      "date_label": "Martedi 22 Dicembre",
-      "is_today": false,
-      "sections": [
-        {
-          "title": "TRANSITION WEEK",
-          "description": "Hi Team,\n\nWe’re wrapping up our current training block this week.\n\nWeek 4/4 will be what I call a transition week.\n\nWhat does that mean? After three weeks of rigid, structured progressions, we're going to change things up slightly. We do so in order to balance the rigidity and flexibility that make up a great training program for CrossFit. \nToo much structure and set systems has its limitations, just as too much variance and chaos does.\nFor us, based on the last 11 years of programming/training/coaching, we've found a 3-week \"on\" / 1-week \"off\" routine to be the most effective way to balance out the above.\n\nThere will be less training overall this week to allow for better quality and better recovery, so that you are ready for a new training week starting next Monday. (One session a day)\n \nIntensity is self-regulated. If you feel great, push. If you don’t, dial it back.\n_______________________\nMonday 28th of December we start fresh and continue our progressive overload with the Heavy/Light design. I can’t wait to show you what’s coming.\n– André Houdet\nnst",
-          "attachments": []
-        },
-        {
-          "title": "WARM UP",
-          "description": "Warm up \n\na.  (Optional) Metabolic prep and blood flow: \n4 min Echo bike (Easy-Moderate tempo)\n \nb.  (Optional) Power Clean mobility Flow: \n60/60 sec Dynamic Anterior hip stretch\n60/60 sec Dynamic Adductor rock\n60/60 sec Dynamic Hamstring stretch\n60/60 sec Dynamic Glute stretch\n60/60 Lat stretch with reach through\n60/60 sec Bent arm (front rack) stretch\n\nc. Barbell build up:\n1 round (Rest as needed between exercises)\n6 Clean Pulls (Empty bar)\n6 Muscle Cleans (Empty bar)\n6 Power Cleans (Empty bar)\n4 Clean Pulls (40/25kg │ 95/65lbs)\n4 Muscle Cleans (40/25kg │ 95/65lbs)\n4 Power Cleans (40/25kg │ 95/65lbs)\n2 Clean Pulls (50-60/35-40kg │ 115-135/80-95lbs)\n2 Muscle Cleans (50-60/35-40kg │ 115-135/80-95lbs)\n2 Power Cleans  (50-60/35-40kg │ 115-135/80-95lbs)",
-          "attachments": [
-            {
-              "title": "Bent arm lat stretch on rig",
-              "kind": "youtube",
-              "src": "https://youtu.be/PmGgddKAcYs"
-            },
-            {
-              "title": "Rings lat stretch with reaches",
-              "kind": "youtube",
-              "src": "https://youtu.be/CjF7FyMas_g"
-            },
-            {
-              "title": "Echo bike",
-              "kind": "youtube",
-              "src": "https://youtu.be/mWQCkhNZwo4"
-            },
-            {
-              "title": "Adductor stretch",
-              "kind": "youtube",
-              "src": "https://youtu.be/72G_djZoJDU"
-            },
-            {
-              "title": "Anterior hip stretch",
-              "kind": "youtube",
-              "src": "https://youtu.be/Ol9UhEDld4Y"
-            },
-            {
-              "title": "Glute stretch",
-              "kind": "youtube",
-              "src": "https://youtu.be/xzHNbO24HX8"
-            },
-            {
-              "title": "Hamstring stretch",
-              "kind": "youtube",
-              "src": "https://youtu.be/hAxXtKCQr6Y"
+              "src": "https://youtu.be/hVcJ1EC4vGQ"
             }
           ]
         },
         {
-          "title": "STRENGTH-SPEED (Hinge)",
-          "description": "Strength-Speed / \"Power\" / Weightlifting, Power Clean (Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week gives you a break from the last 3 weeks of progression and an opportunity to change the training stimulus — not just through lighter loads, but also through different exercise variations and set-ups.\nThis week, we'll be working on our capacity. This means we will continue working on the Power clean, but with moderate-to-heavy loads and a higher volume of repetitions. Make sure to keep moving fast while maintaining good technique and positions.\n----------------------------------\na. 5 sets, going every 45 sec: 4 Hang Power Clean (weight #1)\n- 2 min rest-\n5 sets, going every 45 sec: 6 Hang Hang Power Clean (weight #2)\n- 2 min rest-\n5 sets, going every 45 sec: 8 Hang Power Clean (weight #3)\n\nLoads:\n(Elite)\nweight #1: ♂ 84kg/185lbs ⎹ ♀ 56kg/125lbs\nweight #2: ♂ 70kg/155lbs ⎹ ♀ 48kg/105lbs\nweight #3: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\n\n(Rx)\nweight #1: ♂ 70kg/155lbs ⎹ ♀ 48kg/105lbs\nweight #2: ♂ 61kg/135lbs ⎹ ♀ 38kg/85lbs\nweight #3: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\n\n(Intermediate)\nweight #1: ♂ 61kg/135lbs ⎹ ♀ 38kg/85lbs\nweight #2: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\nweight #3: ♂ 43kg/95lbs ⎹ ♀ 30kg/65lbs\n\nProgression:\nW1: 3RM + back-off sets \nW2: 2RM + back-off sets \nW3: 1RM + back-off sets\nW4: Transition week (capacity bias) (current)\n----------------------------------\nRead more about how weightlifting is developed in our program in attached document.",
+          "title": "S2: CONDITIONING",
+          "description": "Conditioning, Multiple modalities+Carries  - “Lifting the roof” (V02 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\na. Warm-Up \n[Movement Prep]\n1-2 sets\n10 Alt. Reverse Samson Lunges\n10 Alt. Diagonal Toe Touch\n10 Alt. Dynamic Scorpion\n\n[Metabolic Prep]\n5 min Echo Bike performed as 40 sec Easy / 20 sec Hard\n\n[Specific Prep]\nBuild-up to the working weight on the Sandbag and DB Carries.\n\nb. Main set\nElite\nFor time:\n300/240 Calories Echo Bike\n*Every 3rd minute (including 0:00)\n50ft(30m) Sandbag Bearhug Carry (70/45kg │ 150/100lbs)\n50ft(30m) Double DB Farmer Carry (2x45/32.5kg │ 100/70lbs)\n\nRx \nFor time:\n250/200 Calories Echo Bike\n*Every 3rd minute (including 0:00)\n50ft(30m) Sandbag Bearhug Carry (70/45kg │ 150/100lbs)\n50ft(30m) Double DB Farmer Carry (2x32.5/22.5kg │ 2x70/50lbs)\n\nIntermediate\nFor time:\n200/160 Calories Echo Bike\n*Every 3rd minute (including 0:00)\n50ft(30m) Sandbag Bearhug Carry (45/30kg │ 100/65lbs)\n50ft(30m) Double DB Farmer Carry (2x22.5/15kg │ 2x50/35lbs)\n\nIntensity: RPE 9 / “Max effort” / Severe-Extreme intensity domain / Z5.\n\nProgression: (variety progression)\nW1, W2, W3: Various format across the 3 weeks. (Current)\nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": [
             {
-              "title": "Hang Power Cleans",
+              "title": "Plank diagonal toe taps",
               "kind": "youtube",
-              "src": "https://youtu.be/mOh0yZFMo1s"
-            }
-          ]
-        },
-        {
-          "title": "ABSOLUTE STRENGTH (Squat)",
-          "description": "Absolute Strength, Anterior Lower-body (Squat)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week gives you a break from the last 3 weeks of progression and an opportunity to change the training stimulus - not just through lighter loads, but also through different exercise variations and set-ups.\nDuring this transition week, we will focus on a paused approach, performing the same compound movement with a long pause in the stretched position. This allows us to reduce strain on the joints, ligaments, and tendons while improving your rate of force development.\n----------------------------------\na. 5 sets, going every 3rd minute:\n3 Paused Front Squat\n\nLoad: In the context of our transition week, I suggest performing this block by feel. \nPerform the first set at 50% of your 1RM (@50%1RM_FRONTSQ), then build up slowly to a heavy set of 3 paused Front Squats on the 5th and final set. \nAim to accelerate the barbell as much as possible out of the bottom position while maintaining good positions and full range of motion.\nCap at 80% of your 1RM (@80%1RM_FRONTSQ) or RPE 8/10.\n\nTempo: 22X1 (Controlled on the way down, long pause in the bottom position, as fast and as strong as possible on the way up, rest as needed on top).\n\nProgression:\nW1, W2, W3: Same format and volume. The goal is to increase load week to week by approx. 2.5%.\nW4: Transition week. (current) \n----------------------------------\nRead more about how strength is developed in our program in attached document.",
-          "attachments": []
-        },
-        {
-          "title": "STRENGTH ENDURANCE / HYPERTROPHY (Hinge)",
-          "description": "Strength Endurance/Hypertrophy, Posterior Lower-body (Hinge - Unilateral)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week, strength endurance formats will be more oriented toward bodybuilding and hypertrophy, working the same muscle groups as before but in a more isolated, less sport-specific set-up.\n----------------------------------\na. 5 sets, going every 2nd minute:\nA \"tough \"set of Hamstring Curl on rings\n\nTempo: 30X1 (Voluntarily slow on the way out, no pause in extension, as fast & strong as possible on the way back, short pause in flexion).\n\nA \"tough\" set: stop 2-4 reps before failure. Aim to get 8+ reps per set.\n\nProgression:\nW1: 4x10/10.\nW2: 4x8/8 (Heavier). \nW3: 4x6/6 (Heavier). \nW4: Transition week. (current)\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Rings hamstring curls",
-              "kind": "youtube",
-              "src": "https://youtu.be/6BnlTCm1XSQ"
-            }
-          ]
-        },
-        {
-          "title": "CONDITIONING (VO2 max)",
-          "description": "Conditioning, “Lifting the roof” (V02 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\nElite\na. For time:\n45/36 Calories Ski\n15 Alt. Sandbag to Shoulder (♂ 70kg/150lbs ⎹ ♀45kg/100lbs)\n45 Toes to bar\n15 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n- 3 min rest-\n30/24 Calories Ski\n10 Alt. Sandbag to Shoulder (♂ 70kg/150lbs ⎹ ♀45kg/100lbs)\n30 Toes to bar\n10 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n- 3 min rest-\n15/12 Calories Ski\n5 Alt. Sandbag to Shoulder (♂ 70kg/150lbs ⎹ ♀45kg/100lbs)\n15 TTB\n5 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n\nRX\na. For time:\n45/36 Calories Ski\n12 Alt. Sandbag to Shoulder (♂ 70kg/150lbs ⎹ ♀45kg/100lbs)\n36 Toes to bar\n12 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n- 3 min rest-\n30/24 Calories Ski\n8 Alt. Sandbag to Shoulder (♂ 70kg/150lbs ⎹ ♀45kg/100lbs)\n24 Toes to bar\n8 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n- 3 min rest-\n15/12 Calories Ski\n4 Alt. Sandbag to Shoulder (♂ 70kg/150lbs ⎹ ♀45kg/100lbs)\n12 Toes to bar\n4 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n\nIntermediate\na. For time:\n45/36 Calories Ski\n12 Alt. Sandbag to Shoulder (♂ 45kg/100lbs ⎹ ♀30kg/70lbs)\n24 Toes to bar or Kipping Knees to chest\n12 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n- 3 min rest-\n30/24 Calories Ski\n8 Alt. Sandbag to Shoulder (♂ 45kg/100lbs ⎹ ♀30kg/70lbs)\n18 Toes to bar or Kipping Knees to chest\n8 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n- 3 min rest-\n15/12 Calories Ski\n4 Alt. Sandbag to Shoulder (♂ 45kg/100lbs ⎹ ♀30kg/70lbs)\n12 Toes to bar or Kipping Knees to chest\n4 Sections of Sandbag Bearhug Carry (1 section is 25ft/7.6m out + 25ft/7.6m back)\n\nStruggle with TTB?  Follow the progressions found in the attached PDF.\n\nScore: Total time, including the 2x3 min of rest (Make sure to put a comment with what level you completed the workout at)\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Kipping Knees to Chest",
-              "kind": "youtube",
-              "src": "https://youtu.be/7_Ofk0tcbTw"
+              "src": "https://youtu.be/hzbgqtHWX5w"
             },
             {
               "title": "Sandbag Bearhug carry",
@@ -311,40 +555,24 @@
               "src": "https://youtu.be/2n_UZ_bKnS4"
             },
             {
-              "title": "Sandbag to shoulder",
+              "title": "Echo bike",
               "kind": "youtube",
-              "src": "https://youtu.be/sQ7qc722pww"
+              "src": "https://youtu.be/mWQCkhNZwo4"
             },
             {
-              "title": "Toes to bar",
+              "title": "Farmer carry",
               "kind": "youtube",
-              "src": "https://youtu.be/GgNC7QQrtdo"
+              "src": "https://youtu.be/EzBHh-EjKt0"
             },
             {
-              "title": "Ski",
+              "title": "Reverse Samson stretch",
               "kind": "youtube",
-              "src": "https://youtu.be/wunfbZl354o"
-            }
-          ]
-        },
-        {
-          "title": "(OPTIONAL) STRENGTH ACCESSORY",
-          "description": "(Optional) Strength Accessory\n\na. 2-3 rounds for quality:\n21 Toes To Rig with slow eccentric\n18 Alt. Windshield Wipers\n15/15 KB side bents (24-32/16-24kg)",
-          "attachments": [
-            {
-              "title": "Toes to rig with slow eccentric",
-              "kind": "youtube",
-              "src": "https://youtu.be/OAkZDBAhBKM"
+              "src": "https://youtu.be/8rZP6B6cBwk"
             },
             {
-              "title": "Alt. Windshield wipers",
+              "title": "Scorpion stretch",
               "kind": "youtube",
-              "src": "https://youtu.be/gAOfc5eYgko"
-            },
-            {
-              "title": "KB Side bents",
-              "kind": "youtube",
-              "src": "https://youtu.be/x_mNL8ZT7fM"
+              "src": "https://youtu.be/pacbxkFQJ4s"
             }
           ]
         }
@@ -352,198 +580,12 @@
       "empty": false
     },
     {
-      "date": "2026-12-23",
-      "weekday": "MER",
-      "day_number": 23,
-      "date_label": "Mercoledi 23 Dicembre",
-      "is_today": false,
-      "sections": [
-        {
-          "title": "TRANSITION WEEK",
-          "description": "Hi Team,\n\nWe’re wrapping up our current training block this week.\n\nWeek 4/4 will be what I call a transition week.\n\nWhat does that mean? After three weeks of rigid, structured progressions, we're going to change things up slightly. We do so in order to balance the rigidity and flexibility that make up a great training program for CrossFit. \nToo much structure and set systems has its limitations, just as too much variance and chaos does.\nFor us, based on the last 11 years of programming/training/coaching, we've found a 3-week \"on\" / 1-week \"off\" routine to be the most effective way to balance out the above.\n\nThere will be less training overall this week to allow for better quality and better recovery, so that you are ready for a new training week starting next Monday. (One session a day)\n \nIntensity is self-regulated. If you feel great, push. If you don’t, dial it back.\n_______________________\nMonday 28th of December we start fresh and continue our progressive overload with the Heavy/Light design. I can’t wait to show you what’s coming.\n– André Houdet\nnst",
-          "attachments": []
-        },
-        {
-          "title": "WARM UP",
-          "description": "Warm up \n\na.  (Optional) Metabolic prep and blood flow: \n4 min Row performed as 8 sets of: 20 sec Easy / 10 sec Hard\n\nb.  (Optional) Mobility Flow+Banded Activation:\n60/60 sec Lat stretch with reaches\n30 sec Supinated Hang from pull up bar (fully relaxed)\n+\nGeneral banded upper-body warm up:\n20 Banded Pull aparts\n20 Banded Delt raises\n20 Banded Bicep curls\n20 Banded Face Pulls\n20 Banded Tricep extensions\n\nc. Build up: \n15 Supinated ring rows\n15 Empty barbell Bent over rows\n-Into-\nBegin building up to your working sets for the Chin ups and Banded bent over barbell rows",
-          "attachments": [
-            {
-              "title": "Banded pull apart",
-              "kind": "youtube",
-              "src": "https://youtu.be/polViRSRkyw"
-            },
-            {
-              "title": "Banded Tricep extensions",
-              "kind": "youtube",
-              "src": "https://youtu.be/jRC4vC0HVl8"
-            },
-            {
-              "title": "Banded Bicep curls",
-              "kind": "youtube",
-              "src": "https://youtu.be/M_UqIiK8w1Y"
-            },
-            {
-              "title": "Banded face pulls",
-              "kind": "youtube",
-              "src": "https://youtu.be/rIkkxZNrwCg"
-            },
-            {
-              "title": "Banded Delt raises",
-              "kind": "youtube",
-              "src": "https://youtu.be/JJoPGhsdZ5c"
-            },
-            {
-              "title": "Supinated Ring rows",
-              "kind": "youtube",
-              "src": "https://youtu.be/rUTNm00y9oo"
-            },
-            {
-              "title": "Banded Bent over barbell rows",
-              "kind": "youtube",
-              "src": "https://youtu.be/kE2cA2R5BWY"
-            },
-            {
-              "title": "Supine Hang",
-              "kind": "youtube",
-              "src": "https://youtu.be/xMlg4l9KzTw"
-            },
-            {
-              "title": "Rowing",
-              "kind": "youtube",
-              "src": "https://youtu.be/laeQp7wm1Sg"
-            },
-            {
-              "title": "Lat pulsed stretching with reach through",
-              "kind": "youtube",
-              "src": "https://youtu.be/P7scr-51piE"
-            }
-          ]
-        },
-        {
-          "title": "ABSOLUTE STRENGTH (Pull)",
-          "description": "Absolute Strength, Posterior Upper Body (Pull)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week gives you a break from the last 3 weeks of progression and an opportunity to change the training stimulus - not just through lighter loads, but also through different exercise variations and set-ups.\nDuring this transition week, we will focus on a paused approach, performing the same compound movement with a long pause in the stretched position. This allows us to reduce strain on the joints, ligaments, and tendons while improving your rate of force development.\n----------------------------------\na. 5 sets, going every 3rd minute:\n3 Chin-up (2 sec pause at the top)(Optional: add a reverse band)\n\nDifficulty/Load: In the context of our transition week, I suggest performing this block by feel. \nPerform the first set at RPE 5/10, then build up slowly to a heavy set of 3 paused Chin-up on the 5th and final set. \nAim to accelerate the concentric phase as much as possible out of the bottom position while maintaining good positions and full range of motion.\nCap at RPE 8/10.\nFind below different levels to make your chin-ups harder or easier:\n(level 3) Weighted/reverse banded chin-ups\n(level 2) Bodyweight chin-ups\n(level 1) Band assisted chin-ups\n\nTempo: 21X2 (Controlled on the way down, short pause in the bottom position, as fast and as strong as possible on the way up, 2 sec pause on top).\n\nProgression:\nW1, W2, W3: Same format and volume. The goal is to increase the load week to week on the chin-ups. \nW4: Transition Week. (Current)\n----------------------------------\nRead more about how strength is developed in our program in the attached document.",
-          "attachments": [
-            {
-              "title": "Strict Chin ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/m1cv4pmn7cc"
-            },
-            {
-              "title": "Weighted Chin up",
-              "kind": "youtube",
-              "src": "https://youtu.be/Wo53hPKbaEk"
-            },
-            {
-              "title": "Banded Strict Chin up",
-              "kind": "youtube",
-              "src": "https://youtu.be/5p13-QWhGSg"
-            },
-            {
-              "title": "Reverse Banded Pull-Up",
-              "kind": "youtube",
-              "src": "https://youtu.be/KBl7hB-cd-A"
-            }
-          ]
-        },
-        {
-          "title": "STRENGTH ENDURANCE (Press)",
-          "description": "Strength Endurance/Hypertrophy, Anterior Upper Body (Press)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week, strength endurance formats will be more oriented toward bodybuilding and hypertrophy, working the same muscle groups as before but in a more isolated, less sport-specific set-up.\n----------------------------------\na. 5 sets, going every 2nd minute:\nA \"tough \"set of double Banded OH Triceps Extension \n\nTempo: 30X1 (Voluntarily slow on the descent, no pause at the bottom, as fast & strong as possible on the way up, short pause at the top).\n\nA \"tough\" set: stop 2-4 reps before failure. Aim to get 8+ reps per set.\n\nProgression:\nW1: 4x12.\nW2: 4x10 (Heavier). \nW3: 4x8 (Heavier). \nW4: Transition week. (current)\n\nTempo: Controlled eccentric, fast concentric.\n----------------------------------\nRead more about how strength is developed in our program in the attached document.",
-          "attachments": [
-            {
-              "title": "Kneeling Banded OH Tricep extensions",
-              "kind": "youtube",
-              "src": "https://youtu.be/JpTF3zXgqnU"
-            }
-          ]
-        },
-        {
-          "title": "RELATIVE STRENGTH ENDURANCE / GYMNASTICS (Pull)",
-          "description": "(Relative) Strength Endurance / Gymnastics, Pull (Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. After 3 weeks of relative strength endurance work in sport-specific set-ups, we will deload with more isolated exercises and a reduced-volume format.\n----------------------------------\nElite\na. 5 sets, going every 2nd minute:\n6 Ring Muscle-ups + max Ring Dips at the end of the last rep\n\nRX:\na. 5 sets, going every 2nd minute:\n2-4 Ring Muscle-ups + max Ring Dips at the end of the last rep\n\nIntermediate:\n(Option #1)\na. 5 sets, going every 2nd minute:\n2-4 Bar Muscle-ups + max Bar Dips at the end of the last rep\n\n(Option #2)\na. 5 sets, going every 2nd minute:\n4-8 Chest to Bar + a \"tough\" set of Push-ups (elevate hand if needed)\n\nA \"tough\" set: Stop 2-4 reps before failure. Aim to get 5+ reps. \n\nStruggle with Bar/Ring Muscle ups? Follow the progressions found in the attached PDF.\n----------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Ring Muscle ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/17WLm-M4_hk"
-            },
-            {
-              "title": "Kipping Chest to bar (Classic kip)",
-              "kind": "youtube",
-              "src": "https://youtu.be/MIcu1-4mGDU"
-            },
-            {
-              "title": "Push ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/RhX1qB0G-iI"
-            },
-            {
-              "title": "Bar Muscle ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/XUNIaERb7Vw"
-            }
-          ]
-        },
-        {
-          "title": "CONDITIONING (Threshold)",
-          "description": "Conditioning, “Raising the ceiling” (Threshold intervals │ 75-85% effort │ Heavy-Severe intensity domain)\n\nElite+RX\na. 20 min EMOM\neven: 50ft(15m) HSW\nodd: Max calories Row\n\nElite: Add a pirouette in the middle of the first section or ramp over and back your HSW section\n\nIntermediate:\na. 20 min EMOM\neven: 30-40ft(10-12m) HSW\nodd: Max calories Row\n\nScaled\na. 20 min EMOM\neven: 3 Wall Walks (reduce distance if needed)\nodd: Max calories Row\n\nStruggle with HSW?  Follow the progressions found in the attached PDF.\n\nScore: Cumulated calories across the 10 sets (Make sure to put a comment with what level you completed the workout at).\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "HSW",
-              "kind": "youtube",
-              "src": "https://youtu.be/5fJrrPx4iuM"
-            },
-            {
-              "title": "Reduced distance wall walk",
-              "kind": "youtube",
-              "src": "https://youtu.be/MW3efjdbrUE"
-            },
-            {
-              "title": "Wall walks",
-              "kind": "youtube",
-              "src": "https://youtu.be/EEyQzZbxj_Q"
-            },
-            {
-              "title": "HSW pirouette \"rep\"",
-              "kind": "youtube",
-              "src": "https://youtu.be/7ImJcbyyO38"
-            },
-            {
-              "title": "Rowing",
-              "kind": "youtube",
-              "src": "https://youtu.be/qE47GDXPQDY"
-            }
-          ]
-        },
-        {
-          "title": "(OPTIONAL) STRENGTH ACCESSORY",
-          "description": "(Optional) Strength Accessory\n\na. 2-3 sets,\nA “Tough” set of DB Seated Hammer Bicep curls\n-Rest 1 minute-\nA “Tough” set of DB Tricep roll backs\n-Rest 1 minute-\n\nLoad: (DB Hammer Curl and Tricep roll backs)\nTo give you a rough idea of loads, see below: \n(Increase load if you can do more than 15 reps)\n[Elite] 2x15/10kg ⎸ 2x35/25lbs\n[RX] 2x12.5/8kg ⎸ 2x30/20lbs\n[Intermediate] 2x10/6kg ⎸ 2x25/15lbs",
-          "attachments": [
-            {
-              "title": "Double DB Seated Hammer curls",
-              "kind": "youtube",
-              "src": "https://youtu.be/EZRSIn7QQFY"
-            },
-            {
-              "title": "DB Tricep roll back",
-              "kind": "youtube",
-              "src": "https://youtu.be/F1Ifvgor6uE"
-            }
-          ]
-        }
-      ],
-      "empty": false
-    },
-    {
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "weekday": "GIO",
-      "day_number": 24,
-      "date_label": "Giovedi 24 Dicembre",
+      "day_number": 31,
+      "date_label": "Giovedi 31 Dicembre",
       "is_today": false,
       "sections": [
-        {
-          "title": "TRANSITION WEEK",
-          "description": "Hi Team,\n\nWe’re wrapping up our current training block this week.\n\nWeek 4/4 will be what I call a transition week.\n\nWhat does that mean? After three weeks of rigid, structured progressions, we're going to change things up slightly. We do so in order to balance the rigidity and flexibility that make up a great training program for CrossFit. \nToo much structure and set systems has its limitations, just as too much variance and chaos does.\nFor us, based on the last 11 years of programming/training/coaching, we've found a 3-week \"on\" / 1-week \"off\" routine to be the most effective way to balance out the above.\n\nThere will be less training overall this week to allow for better quality and better recovery, so that you are ready for a new training week starting next Monday. (One session a day)\n \nIntensity is self-regulated. If you feel great, push. If you don’t, dial it back.\n_______________________\nMonday 28th of December we start fresh and continue our progressive overload with the Heavy/Light design. I can’t wait to show you what’s coming.\n– André Houdet\nnst",
-          "attachments": []
-        },
         {
           "title": "OPTION 1: FULL REST / BODYWORK",
           "description": "Recovery is what allows athletes to train at a consistently high level and perform to the best of their abilities.\n\nThe hours outside of training play a major role in how effectively you recover from training stressors.\n\nTo get the most out of an athlete, it’s essential to find the right balance between training overload and sufficient recovery. Short periods of increased training stress can temporarily reduce performance and increase fatigue, but when paired with adequate recovery, this can lead to positive adaptation and improved performance. In sport science, this is referred to as Functional Overreaching (FOR). However, when recovery is insufficient and fatigue continues to accumulate without adequate adaptation, athletes may enter a state of Non-Functional Overreaching (NFOR), where performance begins to stagnate or decline.\n\nWe aim to create the right balance by periodizing the program appropriately while also encouraging athletes to self-regulate when needed.\n\nHere are some signs that recovery may be compromised:\n\n-Inability to sustain efforts during high-intensity exercise\n-Increased fatigue during and after training\n-Low mood or reduced motivation\n-Sleep disturbances\n-Persistent soreness or slower recovery between sessions\n\nIt’s important to understand that stressors outside of training are often the biggest obstacle to recovery. Start by analyzing and optimizing the 18–22 hours of the day spent away from training.\n\nBelow are several recovery methods that may help support overall recovery and performance:\n\n#1 Additional Sleep\nSleep remains the most effective and important recovery tool available to athletes.\n\n#2 Methods That May Support Blood Flow and Reduce Muscle Soreness\nThe following methods may help increase circulation, promote relaxation, and improve perceived recovery:\n-Professional bodywork such as physiotherapy or massage\n-Recovery boots/compression therapy\n-Self-myofascial release (foam rolling, lacrosse balls, etc.)\n-Muscle stimulation devices such as Compex\n\n#3 Additional Recovery Strategies\nThese are methods I’ve personally experimented with and occasionally use when feeling the need for some extra recovery support:\n-Epsom salt baths\n-Meditation — recovery is not only physical, but also psychological\n-Barefoot walks on grass/\"earthing\" — while scientific evidence is limited, some athletes find it relaxing and helpful for stress reduction\n-Increased sunlight exposure to support circadian rhythm, mood, and sleep quality\n-Light water movement sessions — the hydrostatic pressure and low-impact nature of water can help promote movement and recovery without adding significant stress to the body",
@@ -551,13 +593,8 @@
         },
         {
           "title": "OPTION 2: CONDITIONING - Run",
-          "description": "Conditioning, Run (Tempo)\n\na. (Optional) Pre-run activation work:\n10/10 leg swings forward\n10/10 leg swings side\n20m heel-to-toe roll\n10m forward pogos\n10m sideways pogos\n10m sideways pogos (other direction)\n10m backwards pogos\n\nb. 40 min Run (Easy)\nIntensity: \"Building the basement\" (“Easy” - Conversational pace │ Z2 │ RPE 3-4)\n\nNote: After 3 weeks of tempo pyramid progression, we will deload by reducing both volume and intensity. Make sure to perform this session at a low RPE.\n\nProgression: (Pyramid, Volume progression)\nW1: 3-5-7-5-3 min at Tempo, 2:30 min jog between.\nW2: 4-6-8-6-4 min at Tempo, 2:30 min jog between. \nW3: 5-7-9-7-5 min at Tempo, 2:30 min jog between. \nW4: 40 minute Easy Run (Current)",
+          "description": "Conditioning Run - “Raising the ceiling” (Threshold │ 80-85% effort │ Heavy-Severe intensity domain)\n\na. (Optional) Pre-run activation work:\n10/10 leg swings forward\n10/10 leg swings side\n20m heel-to-toe roll\n10m forward pogos\n10m sideways pogos\n10m sideways pogos (other direction)\n10m backwards pogos\n-Into-\n5 minute Run performed as 50 sec Easy / 10 sec Moderate-Hard\n\nb. Over-Under intervals\n3 sets,\n2.4km Run performed as 3 rounds of:\n400m at estimated 5k pace ⎹ RPE 8\n400m at 15-30 sec slower than 5k pace ⎹ RPE 6\n-3 min Rest between sets-\n\nFlow: You will perform 2.4km as 3 rounds of 400m Hard + 400m Moderate, with no rest between sets. After the third set, rest 3 minutes, then repeat the same format 2 more times (7.2km total).\n\nProgression: (density progression)\nW1: 3 sets, 2.4km (400/400m over-under) (Current)\nW2: 3 sets, 2.4km (500/300m over-under)\nW3: 3 sets, 2.4km (600/200m over-under)\nW4: 40 min Easy jog\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": [
-            {
-              "title": "Pogos (Forward, Side, Backwards)",
-              "kind": "youtube",
-              "src": "https://youtu.be/tcA4iydTQpQ"
-            },
             {
               "title": "Heel to toe walk",
               "kind": "youtube",
@@ -574,312 +611,337 @@
               "src": "https://youtu.be/UJFCvjC2Cy0"
             },
             {
-              "title": "Run",
+              "title": "Pogos (Forward, Side, Backwards)",
               "kind": "youtube",
-              "src": "https://youtu.be/e_QIx2n5R9M"
+              "src": "https://youtu.be/tcA4iydTQpQ"
             }
           ]
         },
         {
           "title": "OPTION 3: CONDITIONING - C2 bike",
-          "description": "Conditioning, C2 bike\n\na. 60 min Bike (Easy)\nIntensity: \"Building the basement\" (“Easy” - Conversational pace │ Z2 │ RPE 3-4)\n\nNote: After 3 weeks of tempo pyramid progression, we will deload by reducing both volume and intensity. Make sure to perform this session at a low RPE.\n\nProgression: (Pyramid, Volume progression)\nW1: 5-7-9-7-5 min C2 Bike at Tempo, 2:30 min Easy Spin between.\nW2: 6-8-10-8-6 min C2 Bike at Tempo, 2:30 min Easy Spin between. \nW3: 7-9-11-9-7 min C2 Bike at Tempo, 2:30 min Easy Spin between. \nW4: 60 minute Easy Bike (Current)\n------------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "description": "Conditioning C2 Bike - “Raising the ceiling” (Threshold │ 80-85% effort │ Heavy-Severe intensity domain)\n\na. (Optional) 15 min C2 Bike (Easy - Conversational pace)\n-Into-\n5 minute C2 Bike performed as 40 sec Easy / 20 sec Moderate-Hard\n\nb. Over-Under intervals\n3 sets,\n6km C2 bike performed as 3 rounds of:\n1000m at estimated 20 min FTP pace ⎹ RPE 8\n1000m at 80% of estimated 20 min FTP pace ⎹ RPE 6\n-3 min Rest between sets-\n\nFlow: You will perform 6km as 3 sets of 1000m Hard + 1000m Moderate, with no rest between sets. After the third set, rest 3 minutes, then repeat the same format 2 more times (18km total).\n\nc. Cool Down\n5-10 min Easy spin/Walk.\n\nProgression: (density progression)\nW1: 3 sets, 6km (1000/1000m over-under). (Current)\nW2: 3 sets, 6km (1200/800m over-under). \nW3: 3 sets, 6km (1400/600m over-under)\nW4: 40 min Easy jog\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": []
         },
         {
           "title": "OPTION 4: CONDITIONING - Swim",
-          "description": "Conditioning, Swim\n\na. 10 sets of 100m Easy Swim (1000m total)\n- :30 sec between set (to make sure we stay low intensity through the session)-\nIntensity: 60-65% effort / “Easy” / Moderate intensity domain / Z2\n\nProgression: (Ladder, Density progression)\nW1: 3 sets of 50-100-150m at Mod-Hard, 50m Easy Swim after each, 1:15 rest (1350m total).\nW2: 3 sets of 50-100-150m at Mod-Hard, 50m Easy Swim after each, 1:00 rest (1350m total). \nW3: 3 sets of 50-100-150m at Mod-Hard, 50m Easy Swim after each, :45 rest (1350m total). \nW4: 10 x 100m Easy Swim, :30 rest between reps (1000m total) (Current)\n------------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "description": "Conditioning Swim - “Raising the ceiling” (Threshold │ 80-85% effort │ Heavy-Severe intensity domain)\n\na. 200m Swim (Take a small break every 50m if needed to stay at a low intensity and really dial in technique)\n\nb. Over-Under intervals\n6 sets, \n200m Swim performed as 2 rounds of:\n50m at a Mod-Hard pace⎹ RPE 8/\n50m at an Easy pace\n-1 min rest between sets-\n\nIntensity: RPE 8 / “Highest sustainable effort” / Heavy-Severe intensity domain / Z4.\n\nFlow: You will perform 200m as 2 rounds of 50m Mod-Hard + 50m Easy, with no rest between sets. After the second rounds, rest 1 minute, then repeat the same format 5 more times (1.2km total).\n\nProgression: (intensity progression)\nW1, W2, W3: Same format and volume across the 3 weeks aiming to swim slightly faster on the \"over\" part. (Current)\nW4: 1200m Swim, rest as needed every 100m to maintain good form and low intensity.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": []
         }
       ],
       "empty": false
     },
     {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "weekday": "VEN",
-      "day_number": 25,
-      "date_label": "Venerdi 25 Dicembre",
+      "day_number": 1,
+      "date_label": "Venerdi 1 Gennaio",
       "is_today": false,
       "sections": [
         {
-          "title": "TRANSITION WEEK",
-          "description": "Hi Team,\n\nWe’re wrapping up our current training block this week.\n\nWeek 4/4 will be what I call a transition week.\n\nWhat does that mean? After three weeks of rigid, structured progressions, we're going to change things up slightly. We do so in order to balance the rigidity and flexibility that make up a great training program for CrossFit. \nToo much structure and set systems has its limitations, just as too much variance and chaos does.\nFor us, based on the last 11 years of programming/training/coaching, we've found a 3-week \"on\" / 1-week \"off\" routine to be the most effective way to balance out the above.\n\nThere will be less training overall this week to allow for better quality and better recovery, so that you are ready for a new training week starting next Monday. (One session a day)\n \nIntensity is self-regulated. If you feel great, push. If you don’t, dial it back.\n_______________________\nMonday 28th of December we start fresh and continue our progressive overload with the Heavy/Light design. I can’t wait to show you what’s coming.\n– André Houdet\nnst",
-          "attachments": []
+          "title": "S1: WARM-UP - Clean",
+          "description": "Warm up \n\na. (Optional) Mobility: \n60/60 sec Dynamic Anterior hip stretch \n60/60 sec Dynamic Posterior hip stretch\n60/60 sec Dynamic Bent arm Lat stretch \n60 sec Alt. Front rack shoot throughs (barbell front rack for 30 sec + back rack for 30 sec) \n\nb. (Optional) Specific prep: \n1-2 rounds:\nMini-band routine (3x5 Air squats + 5 sec iso hold at parallel on the last rep each time, 3x5 Glute bridges + 5 sec iso hold at the top on the last rep each time)\n\nc. Clean specific prep (empty barbell)\n3-positions Clean pull (from mid-shin, below and above the knees)\n-rest as needed-\n3-positions Muscle clean (from mid-shin, below and above the knees)\n-rest as needed-\n3-positions Power clean (from mid-shin, below and above the knees)\n-rest as needed-\n3-positions Squat clean (from mid-shin, below and above the knees)\n\nd. (Optional) Absolute-speed primer:\n3 sets of 10m Deep Leaps\n-Walk back to the start between sets as recovery-\n\nNote: This piece is optional. Do it only if you have time. It serves as a primer for the strength-speed and absolute strength pieces that follow. By working on your rate of force development and speed, we prime the nervous system for the efforts to come.",
+          "attachments": [
+            {
+              "title": "Bent arm lat stretch on rig",
+              "kind": "youtube",
+              "src": "https://youtu.be/PmGgddKAcYs"
+            },
+            {
+              "title": "Mini band routine (iso hold + squat, iso hold + glute bridge)",
+              "kind": "youtube",
+              "src": "https://youtu.be/lkt1EVCpXDc"
+            },
+            {
+              "title": "Front rack shoot through",
+              "kind": "youtube",
+              "src": "https://youtu.be/8Fg4OIGfV8U"
+            },
+            {
+              "title": "BTN Front rack shoot throughs",
+              "kind": "youtube",
+              "src": "https://youtu.be/z2WTHr4Agcg"
+            },
+            {
+              "title": "Deep Leaps",
+              "kind": "youtube",
+              "src": "https://youtu.be/tkhnIwLmcSQ"
+            },
+            {
+              "title": "3 Position Squat Clean (Mid-shin, Below knees, Above knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/y8cEInwuWKw"
+            },
+            {
+              "title": "3 Position Muscle Clean (Mid-shin, Below knees, Above knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/L7jWd6sOF0g"
+            },
+            {
+              "title": "3 Position Clean Pull (Mid-shin, Below knees, Above knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/Mgx9dbDr7e8"
+            },
+            {
+              "title": "3 Position Power Clean (Mid-shin, Below knees, Above Knees)",
+              "kind": "youtube",
+              "src": "https://youtu.be/vH-tVE1DcBw"
+            },
+            {
+              "title": "Dynamic anterior hip stretch",
+              "kind": "youtube",
+              "src": "https://youtu.be/M5nRWGwU_f0"
+            },
+            {
+              "title": "Dynamic posterior hip box stretch",
+              "kind": "youtube",
+              "src": "https://youtu.be/fcojabIIwNA"
+            }
+          ]
         },
         {
-          "title": "WARM UP",
-          "description": "Warm up \n\na.  (Optional) Metabolic prep and blood flow: \n4 min Echo bike (Easy-Moderate tempo)\n \nb.  (Optional) Squat Snatch mobility Flow: \n10 Deep Squat into Hamstring stretch\n10 Alt. Bottom of squat Thoracic rotations\n10 Bottom of Squat external rotations\n10 Alt. Bottom of Squat Internal rotations\n10 Bottom of squat back and forward flow\n60/60 Dynamic Lat stretch with reach through\n60/60 sec Dynamic Pec Stretch\n+\n (Optional) Shoulder Activation Flow: \nATWYEI Banded routine (10 of each)\n\nc. Barbell build up:\n1 round (Rest as needed between exercises)\n6 Snatch Pulls (Empty bar)\n6 Muscle Snatch (Empty bar)\n6 BNT Snatch Grip Thrusters (Empty Bar)\n6 Squat Snatch  (Empty Bar)\n4 Snatch Pulls (40/25kg │ 95/65lbs)\n4 Muscle Snatch (40/25kg │ 95/65lbs)\n4 BNT Snatch Grip Thrusters (40/25kg │ 95/65lbs)\n4 Squat Snatch (40/25kg │ 95/65lbs)\n2 Snatch Pulls (50-60/35-40kg │ 115-135/80-95lbs)\n2 Muscle Snatch (50-60/35-40kg │ 115-135/80-95lbs)\n2 BNT Snatch Grip Thrusters (50-60/35-40kg │ 115-135/80-95lbs)\n2 Squat Snatch (50-60/35-40kg │ 115-135/80-95lbs)",
+          "title": "S1: STRENGTH-SPEED / WEIGHTLIFTING - Squat Clean",
+          "description": "Strength-Speed / \"Power\" / Weightlifting, Squat Clean (Squat)\n\na. 9 sets, going every 90-120 sec:\nSets 1-2 3 (1.1.1) Squat Clean \nSets 3-5: 2 (1.1) Squat Clean\nSets 6-9: 1 Squat Clean\n\n\"1.1.1\" means the 3 reps are performed as singles, and not touch-and-go. \n\nLoad: The following percentages are averages to aim for in week 1. Make sure each set is performed with good technique and positions before increasing the weight on the next set.\nSet 1: 3 reps at 55-60% of 1RM (@55%1RM_CLEAN-@60% 1RM_CLEAN)\nSet 2: 3 reps at 60-65% of 1RM (@60%1RM_CLEAN-@65% 1RM_CLEAN)\nSet 3: 2 reps at 65-70% of 1RM (@65%1RM_CLEAN-@70% 1RM_CLEAN)\nSet 4: 2 reps at 70-75% of 1RM (@70%1RM_CLEAN-@75% 1RM_CLEAN)\nSet 5: 2 reps at 75-80% of 1RM (@75%1RM_CLEAN-@80% 1RM_CLEAN)\nSets 6-9: 1 rep at 80-85% of 1RM (@80%1RM_CLEAN-@85%1RM_CLEAN)\n\nProgression:\nW1, W2, W3: Same format and volume throughout the 3 weeks. Load will increase by 2.5% on sets 6-9 only, sets 1-5 work as primers. (Current)\nW4: Transition week.\n----------------------------------\nRead more about how weightlifting is developed in our program in attached document.",
           "attachments": [
+            {
+              "title": "Squat Clean",
+              "kind": "youtube",
+              "src": "https://youtu.be/KYDaRArJqqI"
+            }
+          ]
+        },
+        {
+          "title": "S1: ABSOLUTE STRENGTH - Press",
+          "description": "Absolute Strength, Anterior upper-body (Bench press)\n\na. 5 sets, Rest 3 minutes between sets\n4 Bench press performed as 2.2 (30 sec rest between clusters)\n\nNote: “2.2\" means you will perform 4 reps as 2 clusters of 2 reps, with 30 seconds of rest within the cluster.\n\nLoad: “Straight sets” - All sets are performed at 75-80% of 1RM (@75%1RM_BPRESS-@80%1R1RM_BPRESS), choose one weight in that range and keep it for all sets. Make sure to auto-regulate based on how you feel.\n\nBench press tip video: https://www.instagram.com/p/DY2iNX8jO9A/?hl=en&img_index=1\n\nTempo: (Bench press) Controlled decent, no pause. at the chest. As aggressive and strong upwards as possible. Rest as needed in the top. (20X1)\n\nProgression:\nW1, W2, W3: Same format and volume throughout the 3 weeks. Load will increase by 2.5% weekly. (Current)\nW4: Transition week.\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Bench press",
+              "kind": "youtube",
+              "src": "https://youtu.be/PYsVn5tSmVM"
+            }
+          ]
+        },
+        {
+          "title": "S1: STRENGTH ENDURANCE - Pull & Hinge",
+          "description": "Strength Endurance, Posterior Upper + Lower body (Pull & Hinge)\n\na. 15-12-9-6 reps of:\nRomanian Deadlift\nSupinated Bent over Rows\n- 1 min rest after each set-\n\nLoad: Increase load slightly from set to set (♂ 5-10kg ⎸ ♀5-7.5kg). Find suggested starting load below.\n(Elite) 61/38kg ⎸ 135/85lbs\n(Rx) 52/35kg ⎸ 115/75lbs\n(Rx) 43/30kg ⎸ 95/65lbs\n\nFlow explained:\n15 RDLs, 15 Supinated rows, Rest 1 minute, Increase weight.\n12 RDLs, 12 Supinated rows, Rest 1 minute, Increase weight.\n9 RDLs, 9 Supinated rows, Rest 1 minute, Increase weight.\n6 RDLs, 6 Supinated rows.\n\nProgression:\nW1,W2,W3: Various format across the 3 weeks. (Current)\nW4: Transition week. \n----------------------------------\nRead more about how strength is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Romanian deadlifts",
+              "kind": "youtube",
+              "src": "https://youtu.be/sliFvXcjkck"
+            },
+            {
+              "title": "Bent over rows (supinated)",
+              "kind": "youtube",
+              "src": "https://youtu.be/zsJFchb30lg"
+            }
+          ]
+        },
+        {
+          "title": "S1: (OPTIONAL) STRENGTH ACCESSORY",
+          "description": "(Optional) Strength Accessory, Core \n\na. For quality:\n42-30-18 Heel taps\n21-15-9 Cross over Crunches (right side)\n21-15-9 Cross over Crunches (left side)",
+          "attachments": [
+            {
+              "title": "Heel taps",
+              "kind": "youtube",
+              "src": "https://youtu.be/BRVTLtpSoho"
+            },
+            {
+              "title": "Cross over Crunches",
+              "kind": "youtube",
+              "src": "https://youtu.be/dTfB3JdrFcg"
+            }
+          ]
+        },
+        {
+          "title": "S2: CONDITIONING",
+          "description": "Conditioning,  Row + Ski - “Lifting the roof” (Power │ 95-100% effort │ Extreme intensity domain │ Z6)\n\na. Warm-Up \n1 min Ski (Easy)\n15 Row strokes (Legs only)\n1 min Ski (Easy)\n15 Row strokes (Legs+Hips)\n1 min Ski (Easy)\n15 Row strokes (Regular strokes)\n\nNote: Use the format above to dial in technique on the row while remaining at low intensity on the ski erg. \n\nb. Main set\n2 sets of (36 min total):\n6 min Row performed as 30 sec Hard / 30 sec Easy\n-3 min rest-\n6 min Ski performed as 30 sec Hard / 30 sec Easy\n-3 min rest between sets-\n\nIntensity: RPE 9 / “Max effort” / Severe-Extreme intensity domain / Z5.\n\nProgression: (volume progression)\nW1: 4x6x30”/30” (Current)\nW2: 4x8x30”/30”\nW3: 4x10x30”/30”\nW4: Transition week\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Legs Only Rowing (Rowing Technique work)",
+              "kind": "youtube",
+              "src": "https://youtu.be/usjjCUrp_tQ"
+            },
+            {
+              "title": "Legs+Hips+Arms (Rowing Technique work)",
+              "kind": "youtube",
+              "src": "https://youtu.be/pAnRZN2boig"
+            },
+            {
+              "title": "Legs + Hips (Rowing Technique work)",
+              "kind": "youtube",
+              "src": "https://youtu.be/u_UYcyKfGGo"
+            },
+            {
+              "title": "Ski",
+              "kind": "youtube",
+              "src": "https://youtu.be/wunfbZl354o"
+            }
+          ]
+        }
+      ],
+      "empty": false
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "SAB",
+      "day_number": 2,
+      "date_label": "Sabato 2 Gennaio",
+      "is_today": false,
+      "sections": [
+        {
+          "title": "S1: WARM-UP - Gymnastics",
+          "description": "Warm up \n\na. (Optional) General prep: \n30/30 sec Lat stretch on rings\n10/10 Elbow on knee DN External rotation\n\nb. (Optional) Metabolic prep: \n500m Row performed as 250m Easy, 150m Moderate, 100m Hard. \n\nc. Specific prep:\nPull-down Matrix (10 reps facing, 10 reps lateral, 10 reps facing away, 10 reps lateral OH)\n-Then-\n2 rounds:\n5/5 Single Arm Ring rows\n30 sec Deadhang",
+          "attachments": [
+            {
+              "title": "Banded Pull down matrix",
+              "kind": "youtube",
+              "src": "https://youtu.be/xwFL6jvjvqM"
+            },
             {
               "title": "Rings lat stretch with reaches",
               "kind": "youtube",
               "src": "https://youtu.be/CjF7FyMas_g"
             },
             {
-              "title": "Muscle Snatch +  Behind the neck Snatch Grip Thrusters",
+              "title": "Hollow rocks",
               "kind": "youtube",
-              "src": "https://youtu.be/epz0DDW91KE"
+              "src": "https://youtu.be/5hPEy-bcUiU"
             },
             {
-              "title": "Dynamic bent arm pec opener",
+              "title": "Single arm ring row",
               "kind": "youtube",
-              "src": "https://youtu.be/Fv0KnjRiLf8"
+              "src": "https://youtu.be/sV0B7CCPx0k"
             },
             {
-              "title": "Snatch pull",
+              "title": "Rowing",
               "kind": "youtube",
-              "src": "https://youtu.be/kCR_MF928QU"
+              "src": "https://youtu.be/qE47GDXPQDY"
             },
             {
-              "title": "Muscle Snatch",
+              "title": "Dead hang",
               "kind": "youtube",
-              "src": "https://youtu.be/q8NdJbOeSdk"
+              "src": "https://youtu.be/qYz7wEp9zVg"
             },
             {
-              "title": "Squat Snatch",
+              "title": "DB external rotations",
               "kind": "youtube",
-              "src": "https://youtu.be/2SsF1kJu0Xg"
+              "src": "https://youtu.be/2tUyRWwtdds"
             },
             {
-              "title": "ATWYEI banded shoulder warm up",
+              "title": "Ring Rows",
               "kind": "youtube",
-              "src": "https://youtu.be/LUe8FsepRsc"
+              "src": "https://youtu.be/TY4jHSrPTdg"
+            }
+          ]
+        },
+        {
+          "title": "S1: RELATIVE STRENGTH/GYMNASTICS - Pull",
+          "description": "(Relative) Strength / Gymnastics, Pull\n\na. Build-up to 6RM Strict Pull-ups\n\nDifficulty: Start your first sets at an easy level, then build up progressively using the guidelines below.\nTo make the movement easier: reduce the load by performing Banded Strict Pull-ups or Strict Pull-ups with your feet elevated on a box in front of you\nTo make the movement harder: increase the load by adding weight, such as a weighted vest or a DB between your legs.\n\nb. Back-off sets\n3 sets, going every 2nd minute:\nA “tough” set of Banded Strict Pull-ups\n\nA \"tough\" set: Stop 1-3 reps before failure. Aim to get 10+ reps.\n\nBand: All levels will use a band today so you can move with good speed and perform a higher volume of repetitions. Suggested bands from the Rogue band system:\n(Elite) Blue band (30lbs of resistance when fully stretched)\n(Rx) Green band (40lbs of resistance when fully stretched)\n(Intermediate) Black band (65lbs of resistance when fully stretched)\n(Scaled) Ring Rows, no band\n\nProgression: (linear progression)\nW1: 6RM + back-off sets (Current)\nW2: 4RM + back-off sets\nW3: 2RM + back-off sets\nW4: Transition week\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Strict Pull ups",
+              "kind": "youtube",
+              "src": "https://youtu.be/6_FPxRJMRh8"
             },
+            {
+              "title": "Banded Pull ups",
+              "kind": "youtube",
+              "src": "https://youtu.be/NbLbYS6lmNg"
+            },
+            {
+              "title": "Weighted Strict Pull ups",
+              "kind": "youtube",
+              "src": "https://youtu.be/298tWoruFVY"
+            },
+            {
+              "title": "Ring Rows",
+              "kind": "youtube",
+              "src": "https://youtu.be/TY4jHSrPTdg"
+            }
+          ]
+        },
+        {
+          "title": "S1: CONDITIONING - VO2max",
+          "description": "Conditioning,  “Lifting the roof” (VO2 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)+ Gymnastics (Press/Compress) + Weightlifting (Light-Mod. tension / snatch variation)\n\nElite\na. For time;\n30 Strict HSPU\n1000m Row\n30 Power Snatch (61/38kg │ 135/85lbs)\n\nRX \na. 2 rounds for time;\n15 Strict HSPU (Elevate head if needed)\n500m Row\n15 Power Snatch (61/38kg │ 135/85lbs)\n\nIntermediate\na. 2 rounds for time;\n15 Kipping HSPU (Elevate head if needed)\n500m Row\n15 Power Snatch (52/35kg │ 115/75lbs)\n\nScaled\na. 2 rounds for time;\n15 Pike HSPU (Elevate feet if possible)\n500m Row\n15 Power Snatch (43/30kg │ 95/65lbs)\n\nStruggle with KHSPU?  Follow the progressions found in the attached PDF.\n\nIntensity: RPE 9 │ “VO2max” │ “Max effort” │ Severe intensity domain │  Z5.\n\nScore: Time to complete the workout (Make sure to put a comment with what level you completed the workout at).\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": [
+            {
+              "title": "Strict HSPU",
+              "kind": "youtube",
+              "src": "https://youtu.be/8jFtpr0kGQo"
+            },
+            {
+              "title": "Kipping HSPU",
+              "kind": "youtube",
+              "src": "https://youtu.be/z9yQdxo7foE"
+            },
+            {
+              "title": "Rowing",
+              "kind": "youtube",
+              "src": "https://youtu.be/qE47GDXPQDY"
+            },
+            {
+              "title": "Pike HSPU (HSPU series)",
+              "kind": "youtube",
+              "src": "https://youtu.be/Fdxwjq54fm4"
+            },
+            {
+              "title": "Power Snatch",
+              "kind": "youtube",
+              "src": "https://youtu.be/kH42wrujqvM"
+            }
+          ]
+        },
+        {
+          "title": "S1: (OPTIONAL) CONDITIONING - Power",
+          "description": "(Optional) Conditioning,  “Lifting the roof” (Power │ 95+% Effort │ Extreme intensity domain │ Z5-6)(Echo Bike)\n\na. 2-3 sets,\n4 min performed as 20 sec Echo Bike (Hard) / 40 sec Echo Bike (Easy)\n-3 min rest bw sets-\n\nProgression: \nW1,W2,W3: Various Billat style format across the 3 weeks. (Current)\nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": [
             {
               "title": "Echo bike",
               "kind": "youtube",
               "src": "https://youtu.be/mWQCkhNZwo4"
-            },
-            {
-              "title": "Squat Mobility flow",
-              "kind": "youtube",
-              "src": "https://youtu.be/sdsIUctt2ZI"
             }
           ]
         },
         {
-          "title": "STRENGTH-SPEED (Squat)",
-          "description": "Strength-Speed / \"Power\" / Weightlifting, Squat Snatch (Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week gives you a break from the last 3 weeks of progression and an opportunity to change the training stimulus — not just through lighter loads, but also through different exercise variations and set-ups.\nThis week, we'll be working on our capacity. This means we will continue working on the Squat snatch, but with moderate-to-heavy loads and a higher volume of repetitions. Make sure to keep moving fast while maintaining good technique and positions.\n----------------------------------\na. 5 sets, going every 45 sec: 4 OHS (from the floor) (weight #1)\n- 2 min rest-\n5 sets, going every 45 sec: 6 OHS (from the floor) (weight #2)\n- 2 min rest-\n5 sets, going every 45 sec: 8 OHS (from the floor) (weight #3)\n\nNote: This is a great format to practice different ways of getting the barbell overhead: squat snatches, power clean + push jerk, power clean + squat jerk, etc. If you'd like, use this format to focus on one specific style.\n\nLoads:\n(Elite)\nweight #1: ♂ 70kg/155lbs ⎹ ♀ 48kg/105lbs\nweight #2: ♂ 61kg/135lbs ⎹ ♀ 38kg/85lbs\nweight #3: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\n\n(Rx)\nweight #1: ♂ 61kg/135lbs ⎹ ♀ 38kg/85lbs\nweight #2: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\nweight #3: ♂ 43kg/95lbs ⎹ ♀ 30kg/65lbs\n\n(Intermediate)\nweight #1: ♂ 52kg/115lbs ⎹ ♀ 35kg/75lbs\nweight #2: ♂ 43kg/95lbs ⎹ ♀ 30kg/65lbs\nweight #3: ♂ 35kg/75lbs ⎹ ♀ 25kg/55lbs\n\nProgression:\nW1: 3RM + back-off sets.\nW2: 2RM + back-off sets.\nW3: 1RM + back-off sets. (current)\nW4: Transition week (capacity bias)\n----------------------------------\nRead more about how weightlifting is developed in our program in attached document.",
+          "title": "S1: (OPTIONAL) STRENGTH ACCESSORY",
+          "description": "(Optional) Strength Accessory, Delts \n\na. 2-3 sets, \nA “tough” set of Chest supported Y Raises\n-1 minute Rest-\nA “tough” set of Chest supported Reverse Fly\n-1 minute Rest-\nA “tough” set of Chest supported W Raises\n-1 minute Rest-\n\nA \"tough\" set: Stop 2-4 reps before failure. Aim to get 10+ reps per set.\n\n(Suggested) Load:  2x5/2.5kg ⎸ 2x10/5lbs",
           "attachments": [
             {
-              "title": "Overhead squats",
+              "title": "Chest supported W-raises",
               "kind": "youtube",
-              "src": "https://youtu.be/_eslbOQNWHk"
+              "src": "https://youtu.be/fY50ttq3YN0"
+            },
+            {
+              "title": "Chest supported Y-raises",
+              "kind": "youtube",
+              "src": "https://youtu.be/2kgje_f4-Mk"
+            },
+            {
+              "title": "Chest supported T-raises",
+              "kind": "youtube",
+              "src": "https://youtu.be/B4J2AkbFta0"
             }
           ]
         },
         {
-          "title": "ABSOLUTE STRENGTH (Hinge)",
-          "description": "Absolute Strength, Posterior Lower-body (Hinge)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week gives you a break from the last 3 weeks of progression and an opportunity to change the training stimulus - not just through lighter loads, but also through different exercise variations and set-ups.\nDuring this transition week, we will focus on a paused approach, performing the same compound movement with a long pause in the stretched position. This allows us to reduce strain on the joints, ligaments, and tendons while improving your rate of force development.\n----------------------------------\na. 5 sets, going every 3rd minute:\n3 Top-down Floating Deadlift from the rack (2 sec pause right above the floor)\n\nLoad: In the context of our transition week, I suggest performing this block by feel. \nPerform the first set at 40% of your 1RM (@40%1RM_DEADLIFT ), then build up slowly to a heavy set of 3 Deadlifts on the 5th and final set. \nAim to accelerate the barbell as much as possible out of the bottom position while maintaining good positions and full range of motion.\nCap at 70% of your 1RM (@70%1RM_DEADLIFT) or RPE 8/10.\n\nTempo: 22X1 (Controlled on the way down, long pause in the bottom position, as fast and as strong as possible on the way up, rest as needed on top).\n\nProgression:\nW1, W2, W3: Same format and volume. The goal is to increase load week to week by approx. 2.5%.\nW4: Transition week. (current) \n----------------------------------\nRead more about how strength is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Floating Paused Deadlifts",
-              "kind": "youtube",
-              "src": "https://youtu.be/Gbte9K3Fzh8"
-            }
-          ]
+          "title": "S1: (TEAM VERSION) CONDITIONING",
+          "description": "Note: One of the reasons most of us fall in love with CrossFit is the community aspect.\nIt’s being surrounded by others whom are like minded in an environment that brings out the best in us.\nPushing hard in training with a group can for some feel more enjoyable and can often give that extra kick needed to perform better.\nThe \"Team Edition\" add-ons to the program is for those who wishes to do team competitions now and in the future.\nThis will give those of you who might consider going team a structured session that will be based around synchro coordination, team workouts, relays & worm specific training. All elements that are key in creating a successful team.\n\nIt can be hard to coordinate training with 3 others and the program is therefore build in a way that the team session fits in with the rest of the weekly program, so that we make sure you hit everything you need to weekly.\n\nThis piece is to be done instead of the original engine piece.\n_________________________________________\nConditioning, Team of 4\n\na. For time;\n50 Sync. Strict HSPU (One pair works while the other pair holds the worm on shoulder)\n1000m Row (each, at the same time)\n30 Worm Clean & Jerk",
+          "attachments": []
         },
         {
-          "title": "STRENGTH ENDURANCE / HYPERTROPHY (Squat)",
-          "description": "Strength Endurance/Hypertrophy, Anterior Lower-body (Squat - Unilateral)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week, strength endurance formats will be more oriented toward bodybuilding and hypertrophy, working the same muscle groups as before but in a more isolated, less sport-specific set-up.\n----------------------------------\na. 5 sets, going every 2nd minute:\nA \"tough \"set of Banded Sissy Squats\n\nTempo: 30X1 (Voluntarily slow on the way down, no pause at the bottom, as fast & strong as possible on the way back, short pause at the top).\n\nA \"tough\" set: stop 2-4 reps before failure. Aim to get 8+ reps per set.\n\nProgression:\nW1: 4x10/10.\nW2: 4x8/8 (Heavier).\nW3: 4x6/6 (Heavier). \nW4: Transition week. (current)\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Banded Sissy Squat Leg Extensions",
-              "kind": "youtube",
-              "src": "https://youtu.be/8u2mov0j-Ik"
-            }
-          ]
-        },
-        {
-          "title": "CONDITIONING (VO2 max)",
-          "description": "Conditioning, “Lifting the roof” (V02 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\nElite:\na. 15 min max Calories Echo Bike\n*Every 3rd minute, perform:\n10 Alt. DB Snatch (♂ 32.5kg/75lbs ⎹ ♀ 22.5kg/50lbs)\n10 Burpees Lateral over the DB\n\nRX \na. 15 min max Calories Echo Bike\n*Every 3rd minute, perform:\n10 Alt. DB Snatch (♂ 27.5kg/60lbs ⎹ ♀ 20kg/45lbs)\n10 Burpees Lateral over the DB\n\nIntermediate\na. 15 min max Calories Echo Bike\n*Every 3rd minute, perform:\n10 Alt. DB Snatch (♂ 22.5kg/50lbs ⎹ ♀ 15kg/35lbs)\n10 Burpees Lateral over the DB\n\nFlow explained: This workout could also be written as 5 sets of 3 minutes with no rest between sets. In each set, complete 10 Alternating DB Snatches and 10 Burpees, then accumulate as many calories as possible on the Echo Bike in the remaining time.\n\nScore: Calories on the Echo bike when the clock hits 15min (Make sure to put a comment with what level you completed the workout at)\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Burpees lateral over DB's",
-              "kind": "youtube",
-              "src": "https://youtu.be/9MIyTgwexI4"
-            },
-            {
-              "title": "Heavy Alt. DB Snatches",
-              "kind": "youtube",
-              "src": "https://youtu.be/1R-gGw-Gnno"
-            },
-            {
-              "title": "Echo bike",
-              "kind": "youtube",
-              "src": "https://youtu.be/mWQCkhNZwo4"
-            }
-          ]
-        },
-        {
-          "title": "(OPTIONAL) STRENGTH ACCESSORY",
-          "description": "(Optional) Strength Accessory\n\na. 2-3 sets,\n30 sec Seated Plate Twist (15/10kg ⎸ 35/25lbs)\n-30 sec Rest-\n30 sec Alt. V-ups (Light medball is optional here)\n-30 sec Rest-\n-30 sec Rest-\n30 sec Side plank hip dips (right)\n-30 sec Rest-\n30 sec Side plank hip dips (left)\n-30 sec Rest-",
-          "attachments": [
-            {
-              "title": "Side plank hip dip",
-              "kind": "youtube",
-              "src": "https://youtu.be/go81CInyTTU"
-            },
-            {
-              "title": "Seated Plate Twist",
-              "kind": "youtube",
-              "src": "https://youtu.be/5ayd9EJy09I"
-            },
-            {
-              "title": "Alt. Medball V-ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/ffb5OLFlt1M"
-            },
-            {
-              "title": "Alt. V-ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/Ye5Iu23jblk"
-            }
-          ]
+          "title": "S2: CONDITIONING",
+          "description": "Conditioning, Run - “Building the basement” (Endurance │ 60-65% effort │ Moderate intensity domain │ Z2)\n\na. Kenyan Jog (increasing pace) \n8km Run*\n\n*Pace: Run the first 2 kilometers 120 seconds per kilometer slower than your 5K pace (RPE 2-3). Then, every 2 kilometers, aim to go 5-15 seconds per kilometer faster.\nExample (for an athlete with a 4:30/km 5k pace):\n0-2km: 6:30/km\n2-4km: 6:15/km\n4-6km: 6:00/km\n6-8km: 5:45/km\nSince you may be running 3 times a week in the current training block, and we are at the end of the week, stay conservative.\n\nIntensity: RPE 2-4 / “Easy” / Moderate intensity domain / Z2.\n\nProgression: (volume progression)\nW1: 8km, accelerating every 2km  (Current)\nW2: 8km, accelerating every 1km. \nW3: 8km, accelerating every 800m.\nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "attachments": []
         }
       ],
       "empty": false
     },
     {
-      "date": "2026-12-26",
-      "weekday": "SAB",
-      "day_number": 26,
-      "date_label": "Sabato 26 Dicembre",
-      "is_today": false,
-      "sections": [
-        {
-          "title": "TRANSITION WEEK",
-          "description": "Hi Team,\n\nWe’re wrapping up our current training block this week.\n\nWeek 4/4 will be what I call a transition week.\n\nWhat does that mean? After three weeks of rigid, structured progressions, we're going to change things up slightly. We do so in order to balance the rigidity and flexibility that make up a great training program for CrossFit. \nToo much structure and set systems has its limitations, just as too much variance and chaos does.\nFor us, based on the last 11 years of programming/training/coaching, we've found a 3-week \"on\" / 1-week \"off\" routine to be the most effective way to balance out the above.\n\nThere will be less training overall this week to allow for better quality and better recovery, so that you are ready for a new training week starting next Monday. (One session a day)\n \nIntensity is self-regulated. If you feel great, push. If you don’t, dial it back.\n_______________________\nMonday 28th of December we start fresh and continue our progressive overload with the Heavy/Light design. I can’t wait to show you what’s coming.\n– André Houdet\nnst",
-          "attachments": []
-        },
-        {
-          "title": "WARM UP",
-          "description": "Warm up \n\na.  (Optional) Metabolic prep and blood flow: \n4 minutes Ski (8 x 20 sec Easy / 10 sec Hard)\n\nb.  (Optional) Mobility Flow+Activation:\n20/20 Pulsed Pec stretches\n15 Crab Extensions\n10 x (1 Supine Bench Pec Fly + 1 Anterior delt raises) (2x5/2.5kg)\n\nc. Build up: \n15 Empty barbell narrow bench press\n15 Empty barbell wide bench press\n15 Empty barbell regular bench press\n-Into-\nBegin building up to your working sets for the Bench press and plyo push up/chest toss",
-          "attachments": [
-            {
-              "title": "Crab extensions",
-              "kind": "youtube",
-              "src": "https://youtu.be/q50xrR3FmVo"
-            },
-            {
-              "title": "Bench press",
-              "kind": "youtube",
-              "src": "https://youtu.be/SJipL2J8qXI"
-            },
-            {
-              "title": "Ski",
-              "kind": "youtube",
-              "src": "https://youtu.be/wunfbZl354o"
-            },
-            {
-              "title": "2 Way Fly (Pec + Delt / Side + Front)",
-              "kind": "youtube",
-              "src": "https://youtu.be/jKhAZyIOhDI"
-            },
-            {
-              "title": "Pec pulsed stretches",
-              "kind": "youtube",
-              "src": "https://youtu.be/-QMLSNpXpPM"
-            }
-          ]
-        },
-        {
-          "title": "ABSOLUTE STRENGTH (Press)",
-          "description": "Absolute Strength, Anterior Upper Body (Press)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week gives you a break from the last 3 weeks of progression and an opportunity to change the training stimulus - not just through lighter loads, but also through different exercise variations and set-ups.\nDuring this transition week, we will focus on a paused approach, performing the same compound movement with a long pause in the stretched position. This allows us to reduce strain on the joints, ligaments, and tendons while improving your rate of force development.\n----------------------------------\na. 5 sets, going every 3rd minute:\n3 Paused Bench Press\n\nLoad: In the context of our transition week, I suggest performing this block by feel. \nPerform the first set at 50% of your 1RM (@50%1RM_BPRESS), then build up slowly to a heavy set of 3 paused bench press on the 5th and final set. \nAim to accelerate the barbell as much as possible out of the bottom position while maintaining good positions and full range of motion.\nCap at 80% of your 1RM (@80%1RM_BPRESS) or RPE 8/10.\n\nTempo: 22X1 (Controlled on the way down, long pause at the chest, as fast and as strong as possible on the way up, rest as needed on top).\n\nProgression:\nW1, W2, W3: Same format and volume. The goal is to increase load week to week by approx. 2.5% \nW4: Transition week. (current) \n----------------------------------\nRead more about how strength is developed in our program in attached document.",
-          "attachments": []
-        },
-        {
-          "title": "STRENGTH ENDURANCE (Pull)",
-          "description": "Strength Endurance/Hypertrophy, Posterior Upper Body (Pull)(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. This week, strength endurance formats will be more oriented toward bodybuilding and hypertrophy, working the same muscle groups as before but in a more isolated, less sport-specific set-up.\n----------------------------------\na. 5 sets, going every 2nd minute:\nA \"tough \"set of Inverted Rows\n\nTempo: 30X1 (Voluntarily slow on the way out, no pause at the bottom, as fast & strong as possible on the way up, short pause at the top).\n\nA \"tough\" set: stop 2-4 reps before failure. Aim to get 8+ reps per set.\n\nDifficulty: You can increase the difficulty by adding load on your hips or elevating your feet. You can decrease it by raising the bar or bringing your feet back.\n\nProgression:\nW1: 4x10/10.\nW2: 4x8/8 (Heavier). \nW3: 4x6/6 (Heavier). \nW4: Transition Week. (current)\n----------------------------------\nRead more about how strength is developed in our program in the attached document.",
-          "attachments": [
-            {
-              "title": "Inverted rows",
-              "kind": "youtube",
-              "src": "https://youtu.be/yUJEodEpbX8"
-            },
-            {
-              "title": "Inverted rows",
-              "kind": "youtube",
-              "src": "https://youtu.be/pSqCjjjqCiY"
-            }
-          ]
-        },
-        {
-          "title": "RELATIVE STRENGTH ENDURANCE / GYMNASTICS (Compress)",
-          "description": "(Relative) Strength Endurance / Gymnastics, Compress(Transition week)\n\nTransition week: Our transition week is all about waving progressive overload to ensure long-term, sustainable progress. After 3 weeks of relative strength endurance work in sport-specific set-ups, we will deload with more isolated exercises and a reduced-volume format.\n----------------------------------\nElite\na. 10 min EMOM:\neven: 20 GHD Sit-ups\nodd: 30 sec Weighted plank (20/15kg plate)\n\nRX:\na. 10 min EMOM:\neven: 15 GHD Sit-ups\nodd: 30 sec Weighted plank (15/10kg plate)\n\nIntermediate:\na. 10 min EMOM:\neven: 10 GHD Sit-ups (reduce range if needed)\nodd: 30 sec Weighted plank (10/5kg plate)\n----------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Weighted plank",
-              "kind": "youtube",
-              "src": "https://youtu.be/L_KMg1VJirQ"
-            },
-            {
-              "title": "GHD sit ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/B7XWWba0RFQ"
-            },
-            {
-              "title": "Weighted plank",
-              "kind": "youtube",
-              "src": "https://youtu.be/Vt3O28Aoq60"
-            }
-          ]
-        },
-        {
-          "title": "CONDITIONING (Threshold)",
-          "description": "Conditioning, “Raising the ceiling” (Threshold intervals │ 75-85% effort │ Heavy-Severe intensity domain)\n\nElite:\na. For time:\n63 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n21 Bar Muscle-ups\n\n- 2 min rest-\n\n3 rounds of:\n21 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n7 Bar Muscle-ups\n\nRX:\na. For time:\n63 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n15 Bar Muscle-ups\n\n- 2 min rest-\n\n3 rounds of:\n21 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n5 Bar Muscle-ups\n\nIntermediate:\na. For time\n2 rounds of:\n30 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n5 Bar Muscle-ups\n\n- 2 min rest-\n\n4 rounds of:\n15 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n3 Bar Muscle-ups\n\nScaled\na.For time:\n63 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n21 Pull-ups\n\n- 2 min rest-\n\n3 rounds of:\n21 Wall Ball Shots (20/14lbs ⎹ 9/6kg to 10/9ft)\n7 Pull-ups\n\nStruggle with Ring/Bar Muscle-ups or Chest to bar?  Follow the progressions found in the attached PDF.\n\nScore: Total time, rest included. (Make sure to put a comment with what level you completed the workout at)\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
-          "attachments": [
-            {
-              "title": "Ring Muscle ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/17WLm-M4_hk"
-            },
-            {
-              "title": "Kipping Chest to bar (Classic kip)",
-              "kind": "youtube",
-              "src": "https://youtu.be/MIcu1-4mGDU"
-            },
-            {
-              "title": "Bar Muscle ups",
-              "kind": "youtube",
-              "src": "https://youtu.be/XUNIaERb7Vw"
-            },
-            {
-              "title": "Wall balls",
-              "kind": "youtube",
-              "src": "https://youtu.be/ucONNi7Us2E"
-            }
-          ]
-        },
-        {
-          "title": "(OPTIONAL) STRENGTH ACCESSORY",
-          "description": "(Optional) Strength Accessory\n\na. 2-3 sets,\nA “Max” set of DB Anterior Delt raise\n-Rest 1 minute-\nA “Max” set of Banded or Cable Y-Raise\n-Rest 1 minute-\n\nLoad:  To give you a rough idea of loads for the DB Anterior raises, see below: \n[Level 3] 2x10/7.5kg ⎸ 2x25/15lbs\n[Level 2] 2x7.5/5kg ⎸ 2x15/10lbs\n[Level 1] 2x5/2.5kg ⎸ 2x10/5lbs",
-          "attachments": [
-            {
-              "title": "Seated Anterior delt raises",
-              "kind": "youtube",
-              "src": "https://youtu.be/X8rOvtHFJIs"
-            },
-            {
-              "title": "Banded Y-Raises",
-              "kind": "youtube",
-              "src": "https://youtu.be/PEToS3sqOp8"
-            },
-            {
-              "title": "Cable Y-Raises",
-              "kind": "youtube",
-              "src": "https://youtu.be/9n9B0ni33uE"
-            }
-          ]
-        }
-      ],
-      "empty": false
-    },
-    {
-      "date": "2026-12-27",
+      "date": "2027-01-03",
       "weekday": "DOM",
-      "day_number": 27,
-      "date_label": "Domenica 27 Dicembre",
-      "is_today": true,
+      "day_number": 3,
+      "date_label": "Domenica 3 Gennaio",
+      "is_today": false,
       "sections": [
         {
           "title": "FULL REST DAY",
