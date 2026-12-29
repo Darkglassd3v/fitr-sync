@@ -1,15 +1,15 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "today": "2026-12-28",
-  "generated_at": "2026-12-28T04:13:36.339169",
+  "today": "2026-12-29",
+  "generated_at": "2026-12-29T05:36:25.647219",
   "days": [
     {
       "date": "2026-12-28",
       "weekday": "LUN",
       "day_number": 28,
       "date_label": "Lunedi 28 Dicembre",
-      "is_today": true,
+      "is_today": false,
       "sections": [
         {
           "title": "NEW TRAINING BLOCK W1/4",
@@ -206,7 +206,7 @@
       "weekday": "MAR",
       "day_number": 29,
       "date_label": "Martedi 29 Dicembre",
-      "is_today": false,
+      "is_today": true,
       "sections": [
         {
           "title": "S1: WARM-UP - Gymnastics",
@@ -256,7 +256,7 @@
         },
         {
           "title": "S1: RELATIVE STRENGTH/GYMNASTICS - Press",
-          "description": "(Relative) Strength / Gymnastics, Press\n\na. Build-up to 6RM Wall Facing HSPU\n\nDifficulty: Start your first sets at an easy level, then build up progressively using the guidelines below.\nTo make the movement easier:\nReduce the range of motion by elevating your head with AbMats.\nReduce the load by performing Pike Push-Ups with your feet elevated, if possible.\nTo make the movement harder:\nIncrease the range of motion by elevating your hands on plates (deficit).\nIncrease the load by adding weight, such as a weighted vest.\n\nb. Back-off sets\n(Option #1 - if you performed WF HSPU in part \"a\")\n3 sets, going every 2nd minute:\nA “tough” set of Kipping HSPU (back to wall) using the height found in part “a”.\n\n(Option #2 - if you performed Pike HSPU in part \"a\")\n3 sets, going every 2nd minute:\nA “tough” set of Pike Push-ups at a slightly easier difficulty than the height found in part “a” (reduce range of motion or load to get 6+ reps per set).\n\nA \"tough\" set: Stop 1-3 reps before failure. \n\nProgression: (linear progression)\nW1: 6RM + back-off sets (Current)\nW2: 4RM + back-off sets\nW3: 2RM + back-off sets\nW4: Transition week\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
+          "description": "(Relative) Strength / Gymnastics, Press\n\na. Build-up to 6RM Wall Facing HSPU\n\nDifficulty: Start your first sets at an easy level, then build up progressively using the guidelines below.\nTo make the movement easier:\nReduce the range of motion by elevating your head with AbMats.\nReduce the load by performing Pike Push-Ups with your feet elevated, if possible.\nTo make the movement harder:\nIncrease the range of motion by elevating your hands on plates (deficit).\n\nb. Back-off sets\n(Option #1 - if you performed WF HSPU in part \"a\")\n3 sets, going every 2nd minute:\nA “tough” set of Kipping HSPU (back to wall) using the height found in part “a”.\n\n(Option #2 - if you performed Pike HSPU in part \"a\")\n3 sets, going every 2nd minute:\nA “tough” set of Pike Push-ups at a slightly easier difficulty than the height found in part “a” (reduce range of motion or load to get 6+ reps per set).\n\nA \"tough\" set: Stop 1-3 reps before failure. \n\nProgression: (linear progression)\nW1: 6RM + back-off sets (Current)\nW2: 4RM + back-off sets\nW3: 2RM + back-off sets\nW4: Transition week\n----------------------------------\nRead more about how strength is developed in our program in attached document.",
           "attachments": [
             {
               "title": "Deficit pike HSPU (HSPU series)",
@@ -292,7 +292,7 @@
         },
         {
           "title": "S1: CONDITIONING - Threshold",
-          "description": "Conditioning, “Raising the ceiling” (Threshold │ 80-85% effort │ Heavy-Severe intensity domain) + Gymnastics (Pull) + Weightlifting (Light-Mod. tension / clean variation)\n\nElite\na. 2-2-2-3 min Intervals\n12 Toes to bar\n12 Chest to Bar \n+ Max Power cleans (61/38kg │ 135/85lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 Power cleans.\n\nRX \na. 2-2-2-3 min Intervals\n10 Toes to bar\n10 Chest to Bar \n+ Max Power cleans (52/35kg │ 115/75lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 power cleans.\n\nIntermediate\na. 2-2-2-3 min Intervals\n10 Toes to bar\n10 Chest to Bar \n+ Max Power cleans (43/30kg │ 95/65lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 power cleans.\n\nScaled\n(Option #1)\na. 2-2-2-3 min Intervals\n10 Knees to chest\n10 Pull-ups \n+ Max Power cleans (43/30kg │ 95/65lbs) in the remaining time of each intervals\n\nCap: The workout stops when you accumulate 60 power cleans.\n\n(Option #2)\nStruggle with TTB/C2B?  Follow the progressions found in the attached PDF.\n\nFlow: You have 4 intervals of 2 minutes of work followed by 1 minute of rest. Start each interval with the gymnastics, then accumulate as many Power cleans as possible in the remaining time.\nThe 4th and final interval is 3 minutes long. If you accumulate 60 Power Cleans before it ends, the workout stops.\n\nIntensity: RPE 8 │ “Threshold” │ “Highest sustainable effort” │ Heavy-Severe intensity domain │  Z4\n\nScore: Time to complete the entire workout (including rest time), or reps of power cleans completed at the end of the time cap (Make sure to put a comment with what level you completed the workout at).\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "description": "Conditioning, “Raising the ceiling” (Threshold │ 80-85% effort │ Heavy-Severe intensity domain) + Gymnastics (Pull) + Weightlifting (Light-Mod. tension / clean variation)\n\nElite\na. 2-2-2-3 min Intervals\n12 Toes to bar\n12 Chest to Bar \n+ Max Power cleans (61/38kg │ 135/85lbs) in the remaining time of each intervals\n\nCap: The workout stops if you accumulate 60 Power cleans.\n\nRX \na. 2-2-2-3 min Intervals / 1 minute Rest between\n10 Toes to bar\n10 Chest to Bar \n+ Max Power cleans (52/35kg │ 115/75lbs) in the remaining time of each intervals\n\nCap: The workout stops if you accumulate 60 power cleans.\n\nIntermediate\na. 2-2-2-3 min Intervals / 1 minute Rest between\n10 Toes to bar\n10 Chest to Bar \n+ Max Power cleans (43/30kg │ 95/65lbs) in the remaining time of each intervals\n\nCap: The workout stops if you accumulate 60 power cleans.\n\nScaled\n(Option #1)\na. 2-2-2-3 min Intervals / 1 minute Rest between\n10 Knees to chest\n10 Pull-ups \n+ Max Power cleans (43/30kg │ 95/65lbs) in the remaining time of each intervals\n\nCap: The workout stops if you accumulate 60 power cleans.\n\n(Option #2)\nStruggle with TTB/C2B?  Follow the progressions found in the attached PDF.\n\nFlow: You have 4 intervals of 2 minutes of work followed by 1 minute of rest. Start each interval with the gymnastics, then accumulate as many Power cleans as possible in the remaining time.\nThe 4th and final interval is 3 minutes long. If you accumulate 60 Power Cleans before it ends, the workout stops.\n\nIntensity: RPE 8 │ “Threshold” │ “Highest sustainable effort” │ Heavy-Severe intensity domain │  Z4\n\nScore: Time to complete the entire workout (including rest time), or reps of power cleans completed at the end of the time cap (Make sure to put a comment with what level you completed the workout at).\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": [
             {
               "title": "Kipping Pull ups",
@@ -323,7 +323,7 @@
         },
         {
           "title": "S1: (OPTIONAL) CONDITIONING - VO2max",
-          "description": "(Optional) Conditioning, “Lifting the roof” (VO2 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\na. 4 min AMRAP: 750/600m Ski + Max burpees to platform\n-2 min rest-\n3 min AMRAP: 500/400m Ski + Max burpees to platform\n-2 min rest-\n2 min AMRAP: 250/200m Ski + Max burpees to platform\n-2 min rest-\n1 min AMRAP: 125/100m Ski + Max burpees to platform \n\nScore: Burpees to platform accumulated.\n\nProgression: \nW1,W2,W3: Various pyramidal format across the 3 weeks. (Current)\nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
+          "description": "(Optional) Conditioning, “Lifting the roof” (VO2 max │ 90+% Effort │ Severe-Extreme intensity domain │ Z4-5)\n\na. 4 min AMRAP:\n750/600m Ski + Max burpees to platform\n-2 min rest-\n3 min AMRAP:\n500/400m Ski + Max burpees to platform\n-2 min rest-\n2 min AMRAP:\n250/200m Ski + Max burpees to platform\n-2 min rest-\n1 min AMRAP:\n125/100m Ski + Max burpees to platform \n\nScore: Burpees to platform accumulated.\n\nProgression: \nW1,W2,W3: Various pyramidal format across the 3 weeks. (Current)\nW4: Transition week.\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": [
             {
               "title": "Burpee to ski erg platform",
@@ -370,7 +370,7 @@
         },
         {
           "title": "S1: (TEAM VERSION) CONDITIONING",
-          "description": "Note: One of the reasons most of us fall in love with CrossFit is the community aspect.\nIt’s being surrounded by others whom are like minded in an environment that brings out the best in us.\nPushing hard in training with a group can for some feel more enjoyable and can often give that extra kick needed to perform better.\nThe \"Team Edition\" add-ons to the program is for those who wishes to do team competitions now and in the future.\nThis will give those of you who might consider going team a structured session that will be based around synchro coordination, team workouts, relays & worm specific training. All elements that are key in creating a successful team.\n\nIt can be hard to coordinate training with 3 others and the program is therefore build in a way that the team session fits in with the rest of the weekly program, so that we make sure you hit everything you need to weekly.\n\nThis piece is to be done instead of the original engine piece.\n_________________________________________\nConditioning, Team of 4\n\na. 2-2-2-3 min Intervals\n12 Sync. Toes to bar (M/F Pairs, at the same time)\n12 Sync. Chest to Bar (M/F Pairs, at the same time)\n+ max Conga line Power Cleans (52/35kg │ 115/75lbs) in the remaining time of each intervals (All 4)\n\nCap: The workout stops when you accumulate 60 power cleans.",
+          "description": "Note: One of the reasons most of us fall in love with CrossFit is the community aspect.\nIt’s being surrounded by others whom are like minded in an environment that brings out the best in us.\nPushing hard in training with a group can for some feel more enjoyable and can often give that extra kick needed to perform better.\nThe \"Team Edition\" add-ons to the program is for those who wishes to do team competitions now and in the future.\nThis will give those of you who might consider going team a structured session that will be based around synchro coordination, team workouts, relays & worm specific training. All elements that are key in creating a successful team.\n\nIt can be hard to coordinate training with 3 others and the program is therefore build in a way that the team session fits in with the rest of the weekly program, so that we make sure you hit everything you need to weekly.\n\nThis piece is to be done instead of the original engine piece.\n_________________________________________\nConditioning, Team of 4\n\na. 2-2-2-3 min Intervals / 1 minute Rest\n12 Sync. Toes to bar (M/F Pairs, at the same time)\n12 Sync. Chest to Bar (M/F Pairs, at the same time)\n+ max Conga line Power Cleans (52/35kg │ 115/75lbs) in the remaining time of each intervals (All 4)\n\nCap: The workout stops if you accumulate 60 power cleans.",
           "attachments": []
         },
         {
@@ -596,6 +596,11 @@
           "description": "Conditioning Run - “Raising the ceiling” (Threshold │ 80-85% effort │ Heavy-Severe intensity domain)\n\na. (Optional) Pre-run activation work:\n10/10 leg swings forward\n10/10 leg swings side\n20m heel-to-toe roll\n10m forward pogos\n10m sideways pogos\n10m sideways pogos (other direction)\n10m backwards pogos\n-Into-\n5 minute Run performed as 50 sec Easy / 10 sec Moderate-Hard\n\nb. Over-Under intervals\n3 sets,\n2.4km Run performed as 3 rounds of:\n400m at estimated 5k pace ⎹ RPE 8\n400m at 15-30 sec slower than 5k pace ⎹ RPE 6\n-3 min Rest between sets-\n\nFlow: You will perform 2.4km as 3 rounds of 400m Hard + 400m Moderate, with no rest between sets. After the third set, rest 3 minutes, then repeat the same format 2 more times (7.2km total).\n\nProgression: (density progression)\nW1: 3 sets, 2.4km (400/400m over-under) (Current)\nW2: 3 sets, 2.4km (500/300m over-under)\nW3: 3 sets, 2.4km (600/200m over-under)\nW4: 40 min Easy jog\n---------------------------------\nRead more about how endurance and gymnastics is developed in our program in attached document.",
           "attachments": [
             {
+              "title": "Pogos (Forward, Side, Backwards)",
+              "kind": "youtube",
+              "src": "https://youtu.be/tcA4iydTQpQ"
+            },
+            {
               "title": "Heel to toe walk",
               "kind": "youtube",
               "src": "https://youtu.be/pD2OE26TN7g"
@@ -609,11 +614,6 @@
               "title": "Leg swings (forward)",
               "kind": "youtube",
               "src": "https://youtu.be/UJFCvjC2Cy0"
-            },
-            {
-              "title": "Pogos (Forward, Side, Backwards)",
-              "kind": "youtube",
-              "src": "https://youtu.be/tcA4iydTQpQ"
             }
           ]
         },
@@ -645,6 +645,11 @@
               "title": "Bent arm lat stretch on rig",
               "kind": "youtube",
               "src": "https://youtu.be/PmGgddKAcYs"
+            },
+            {
+              "title": "Dynamic posterior hip box stretch",
+              "kind": "youtube",
+              "src": "https://youtu.be/fcojabIIwNA"
             },
             {
               "title": "Mini band routine (iso hold + squat, iso hold + glute bridge)",
@@ -690,11 +695,6 @@
               "title": "Dynamic anterior hip stretch",
               "kind": "youtube",
               "src": "https://youtu.be/M5nRWGwU_f0"
-            },
-            {
-              "title": "Dynamic posterior hip box stretch",
-              "kind": "youtube",
-              "src": "https://youtu.be/fcojabIIwNA"
             }
           ]
         },
@@ -875,6 +875,11 @@
               "src": "https://youtu.be/z9yQdxo7foE"
             },
             {
+              "title": "Power Snatch",
+              "kind": "youtube",
+              "src": "https://youtu.be/kH42wrujqvM"
+            },
+            {
               "title": "Rowing",
               "kind": "youtube",
               "src": "https://youtu.be/qE47GDXPQDY"
@@ -883,11 +888,6 @@
               "title": "Pike HSPU (HSPU series)",
               "kind": "youtube",
               "src": "https://youtu.be/Fdxwjq54fm4"
-            },
-            {
-              "title": "Power Snatch",
-              "kind": "youtube",
-              "src": "https://youtu.be/kH42wrujqvM"
             }
           ]
         },
